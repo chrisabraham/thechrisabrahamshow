@@ -712,5 +712,11 @@
     "duration": 918,
     "sha256": "cda0a35341e4f02aa495325a3ad1fe3f872be6e45fed1331fc2666991d79a02a",
     "voice": "avocado_v2:qvd_02406"
+  },
+  "prosecute-your-friends-first": {
+    "bytes": 5409534,
+    "duration": 673.824,
+    "sha256": "bc5e3a0729223748f252e6114373ab69138cfe3a25cfc6bbf2ad6127d8255af1",
+    "voice": "avocado_v2:qvd_02406"
   }
 }
