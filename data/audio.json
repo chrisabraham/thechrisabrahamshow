@@ -718,5 +718,11 @@
     "duration": 673.824,
     "sha256": "bc5e3a0729223748f252e6114373ab69138cfe3a25cfc6bbf2ad6127d8255af1",
     "voice": "avocado_v2:qvd_02406"
+  },
+  "nobody-grades-the-homework": {
+    "bytes": 6190974,
+    "duration": 771.504,
+    "sha256": "77f12d972bd4747a8e4f422f022727e0c007c1e3feded42e8a172fe7e423d7ca",
+    "voice": "avocado_v2:qvd_02406"
   }
 }
