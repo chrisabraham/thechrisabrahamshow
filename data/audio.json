@@ -724,5 +724,11 @@
     "duration": 771.504,
     "sha256": "77f12d972bd4747a8e4f422f022727e0c007c1e3feded42e8a172fe7e423d7ca",
     "voice": "avocado_v2:qvd_02406"
+  },
+  "one-man-playing-chess-against-himself": {
+    "bytes": 5079486,
+    "duration": 632.568,
+    "sha256": "9731947ffe8d0b3599d1ac7e6649d9b645ecbaf57c89c2467a1026d10523852b",
+    "voice": "avocado_v2:qvd_02406"
   }
 }
