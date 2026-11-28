@@ -730,5 +730,11 @@
     "duration": 632.568,
     "sha256": "9731947ffe8d0b3599d1ac7e6649d9b645ecbaf57c89c2467a1026d10523852b",
     "voice": "avocado_v2:qvd_02406"
+  },
+  "the-unholy-priesthood": {
+    "bytes": 7533630,
+    "duration": 939,
+    "sha256": "450eb07ea63128d03d3a77428cd1211f2a94b6985d40a55d3788e90e494d61f0",
+    "voice": "avocado_v2:qvd_02406"
   }
 }
