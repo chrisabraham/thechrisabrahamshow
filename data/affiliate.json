@@ -3,6 +3,10 @@
  "note": "Amazon Associates links. The build links the first mention of each item on a page (show notes and transcript separately). asin = a verified product page; search = an Amazon search, for products and editions without one obvious listing. ci = match any case. Longer titles come first so they win over shorter ones.",
  "items": [
   {
+   "match": "Dissolving Illusions",
+   "search": "Dissolving Illusions: Disease, Vaccines, and the Forgotten History"
+  },
+  {
    "match": "Slow Jogging: Lose Weight, Stay Healthy, and Have Fun with Science-Based, Natural Running",
    "asin": "1510708316"
   },

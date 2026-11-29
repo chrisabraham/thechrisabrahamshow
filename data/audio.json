@@ -161,6 +161,12 @@
   "sha256": "d952e9e495839bfee57be54ef083df91e8cdc557147b8c272760b663c25d6a84",
   "voice": "avocado_v2:qvd_02406"
  },
+ "fact-checking-was-censorship": {
+  "bytes": 15325869,
+  "duration": 1916,
+  "sha256": "c179ed80a8437ae83cfc3c4529e192b224875c28a9036bfe8998080176e12db2",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "ferraris-are-not-everyday-cars": {
   "bytes": 4091557,
   "duration": 511,
