@@ -221,6 +221,12 @@
   "sha256": "b65768f284fd499ab00744f45561963e2fbed51ecc9cf1b4f90e4d1b31432623",
   "voice": "avocado_v2:qvd_02406"
  },
+ "gta-vi-jason-and-lucia": {
+  "bytes": 12808062,
+  "duration": 1598,
+  "sha256": "e603f43d6c20586a1ed54a5e7a133f70ff36f724ba72296546199c5d0a0f8aa5",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "gw-mens-rowing-alumni-night": {
   "bytes": 2226469,
   "duration": 278,
