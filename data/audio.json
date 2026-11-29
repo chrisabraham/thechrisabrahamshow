@@ -215,6 +215,12 @@
   "sha256": "bc4b4035f2814144ca4367ee5dbff05d36f1a5a041e309c22a8b1ed96a257e51",
   "voice": "avocado_v2:qvd_02406"
  },
+ "good-free-open": {
+  "bytes": 22309477,
+  "duration": 2788,
+  "sha256": "b65768f284fd499ab00744f45561963e2fbed51ecc9cf1b4f90e4d1b31432623",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "gw-mens-rowing-alumni-night": {
   "bytes": 2226469,
   "duration": 278,
