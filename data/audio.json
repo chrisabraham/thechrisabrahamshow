@@ -221,6 +221,12 @@
   "sha256": "991689454c9f41637ce29266582fa1ca73f7a4065475bc9909ed1d4f5205f08d",
   "voice": "avocado_v2:qvd_02406"
  },
+ "i-am-a-page-salesman": {
+  "bytes": 4969854,
+  "duration": 618,
+  "sha256": "8e1cd68681df841bed07036eb703a9b0319c4fefedbfcabee73b100113505f64",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "i-dont-hate-trump-enough": {
   "bytes": 5732197,
   "duration": 716,
