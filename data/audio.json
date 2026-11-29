@@ -119,6 +119,12 @@
   "sha256": "14aadd518f94797b3905d900f9341d61412e16388d16f65c2e5022357a59a051",
   "voice": "avocado_v2:qvd_02406"
  },
+ "done-with-private-eyes": {
+  "bytes": 7791021,
+  "duration": 973,
+  "sha256": "b614ef1d4a2b4c8beac07bdd055e9c195226d70ab0af91bcbc96cb83d77a9f3d",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "dont-let-the-last-through-the-door-hit-you-in-the-ass": {
   "bytes": 8084670,
   "duration": 1008,
@@ -569,6 +575,12 @@
   "sha256": "efae83f821b5489d57ef0949b2156b57f0fe249929c0c8ba02c59fe699f25560",
   "voice": "avocado_v2:qvd_02406"
  },
+ "the-knee-jerks-in-madrid": {
+  "bytes": 6531006,
+  "duration": 814,
+  "sha256": "2e567e9a528c73e6aea6579d5da221da55b65036c648e378b64a1f5509d40458",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "the-loan-is-called": {
   "bytes": 3837733,
   "duration": 479,
@@ -723,6 +735,12 @@
   "bytes": 6539749,
   "duration": 817,
   "sha256": "094dd2a5fc2ed402f54626b2189a2bb992bb46657ea58bf6fa42007d61a7306b",
+  "voice": "avocado_v2:qvd_02406"
+ },
+ "winning-the-battles-losing-the-wars": {
+  "bytes": 4667070,
+  "duration": 581,
+  "sha256": "ffe04969e51f519411502e091ebb4d9a3418390843d66db9bbb5b358efd98c55",
   "voice": "avocado_v2:qvd_02406"
  },
  "yankee-doodle": {
