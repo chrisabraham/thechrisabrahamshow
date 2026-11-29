@@ -1193,6 +1193,7 @@ SUGGESTED_COUNT = 5
 SUGGESTED_FLOOR = 0.03
 SUGGESTED_SIBLING_BOOST = 0.30
 SUGGESTED_SIBLINGS = [
+    ("dont-stoke-envy", "done-with-private-eyes"),
     ("measles-crossed-three-borders", "not-the-governments-job"),
     ("measles-crossed-three-borders", "the-asymmetry-of-grace"),
     ("nobody-pays-a-proportion", "profit-is-not-a-sin"),

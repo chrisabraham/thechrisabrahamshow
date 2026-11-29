@@ -119,16 +119,16 @@
   "sha256": "14aadd518f94797b3905d900f9341d61412e16388d16f65c2e5022357a59a051",
   "voice": "avocado_v2:qvd_02406"
  },
- "done-with-private-eyes": {
-  "bytes": 7791021,
-  "duration": 973,
-  "sha256": "b614ef1d4a2b4c8beac07bdd055e9c195226d70ab0af91bcbc96cb83d77a9f3d",
-  "voice": "avocado_v2:qvd_02406"
- },
  "dont-let-the-last-through-the-door-hit-you-in-the-ass": {
   "bytes": 8084670,
   "duration": 1008,
   "sha256": "50bccf055d8aea527f24eb498301ea1815b7cc919509bf05a638976f28dac448",
+  "voice": "avocado_v2:qvd_02406"
+ },
+ "dont-stoke-envy": {
+  "bytes": 4799166,
+  "duration": 597,
+  "sha256": "4c55b88f8b03f63aab058a77c8b23bd7c445c92816773d43520ba2d562f6b595",
   "voice": "avocado_v2:qvd_02406"
  },
  "either-whole-or-hole": {
@@ -567,12 +567,6 @@
   "bytes": 5313061,
   "duration": 664,
   "sha256": "efae83f821b5489d57ef0949b2156b57f0fe249929c0c8ba02c59fe699f25560",
-  "voice": "avocado_v2:qvd_02406"
- },
- "the-knee-jerks-in-madrid": {
-  "bytes": 6531006,
-  "duration": 814,
-  "sha256": "2e567e9a528c73e6aea6579d5da221da55b65036c648e378b64a1f5509d40458",
   "voice": "avocado_v2:qvd_02406"
  },
  "the-loan-is-called": {
