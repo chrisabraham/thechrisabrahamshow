@@ -300,6 +300,206 @@
   {
    "match": "Roku",
    "search": "Roku"
+  },
+  {
+   "match": "Grand Theft Auto VI",
+   "search": "Grand Theft Auto VI"
+  },
+  {
+   "match": "Georgie & Mandy's First Marriage",
+   "search": "Georgie and Mandy's First Marriage"
+  },
+  {
+   "match": "The Ballad of Songbirds and Snakes",
+   "search": "The Ballad of Songbirds and Snakes"
+  },
+  {
+   "match": "Capitalism, Socialism and Democracy",
+   "search": "Capitalism, Socialism and Democracy"
+  },
+  {
+   "match": "In the Name of Women's Rights",
+   "search": "In the Name of Women's Rights Sara Farris"
+  },
+  {
+   "match": "The Revolt of the Cockroach People",
+   "search": "The Revolt of the Cockroach People"
+  },
+  {
+   "match": "Beverly Hills, 90210",
+   "search": "Beverly Hills 90210 complete series"
+  },
+  {
+   "match": "The Consolation of Philosophy",
+   "search": "The Consolation of Philosophy"
+  },
+  {
+   "match": "Conflict of the Faculties",
+   "search": "Conflict of the Faculties Kant"
+  },
+  {
+   "match": "Red Dead Redemption 2",
+   "search": "Red Dead Redemption 2"
+  },
+  {
+   "match": "Living Buddha, Living Christ",
+   "search": "Living Buddha, Living Christ"
+  },
+  {
+   "match": "Grand Theft Auto 6",
+   "search": "Grand Theft Auto VI"
+  },
+  {
+   "match": "The Wrath of Khan",
+   "search": "Star Trek II The Wrath of Khan"
+  },
+  {
+   "match": "God and the Astronomers",
+   "search": "God and the Astronomers"
+  },
+  {
+   "match": "Captain America Comics",
+   "search": "Captain America Comics"
+  },
+  {
+   "match": "The Usual Suspects",
+   "search": "The Usual Suspects"
+  },
+  {
+   "match": "Deschooling Society",
+   "search": "Deschooling Society"
+  },
+  {
+   "match": "The Last Ringbearer",
+   "search": "The Last Ringbearer"
+  },
+  {
+   "match": "Triumph of the Will",
+   "search": "Triumph of the Will"
+  },
+  {
+   "match": "The Hunger Games",
+   "search": "The Hunger Games"
+  },
+  {
+   "match": "Uncanny X-Men",
+   "search": "Uncanny X-Men"
+  },
+  {
+   "match": "Apocalypse Now",
+   "search": "Apocalypse Now"
+  },
+  {
+   "match": "The Mandalorian",
+   "search": "The Mandalorian"
+  },
+  {
+   "match": "The Good Fight",
+   "search": "The Good Fight complete series"
+  },
+  {
+   "match": "Action Comics",
+   "search": "Action Comics"
+  },
+  {
+   "match": "Breaking Bad",
+   "search": "Breaking Bad complete series"
+  },
+  {
+   "match": "The West Wing",
+   "search": "The West Wing complete series"
+  },
+  {
+   "match": "Catching Fire",
+   "search": "Catching Fire Suzanne Collins"
+  },
+  {
+   "match": "Elmer Gantry",
+   "search": "Elmer Gantry"
+  },
+  {
+   "match": "The Apprentice",
+   "search": "The Apprentice TV series"
+  },
+  {
+   "match": "Murdoch Mysteries",
+   "search": "Murdoch Mysteries"
+  },
+  {
+   "match": "Mockingjay",
+   "search": "Mockingjay Suzanne Collins"
+  },
+  {
+   "match": "The Bucket List",
+   "search": "The Bucket List movie"
+  },
+  {
+   "match": "The Good Wife",
+   "search": "The Good Wife complete series"
+  },
+  {
+   "match": "San Andreas",
+   "search": "Grand Theft Auto San Andreas"
+  },
+  {
+   "match": "Rookie Blue",
+   "search": "Rookie Blue complete series"
+  },
+  {
+   "match": "Vice City",
+   "search": "Grand Theft Auto Vice City"
+  },
+  {
+   "match": "Star Wars",
+   "search": "Star Wars"
+  },
+  {
+   "match": "Star Trek",
+   "search": "Star Trek"
+  },
+  {
+   "match": "60 Minutes",
+   "search": "60 Minutes"
+  },
+  {
+   "match": "Space Force",
+   "search": "Space Force TV series"
+  },
+  {
+   "match": "Phaedrus",
+   "search": "Phaedrus Plato"
+  },
+  {
+   "match": "Cockroaches",
+   "search": "Cockroaches Scholastique Mukasonga"
+  },
+  {
+   "match": "Hot Wheels",
+   "search": "Hot Wheels"
+  },
+  {
+   "match": "Die Hard",
+   "search": "Die Hard"
+  },
+  {
+   "match": "Columbo",
+   "search": "Columbo complete series"
+  },
+  {
+   "match": "The Unit",
+   "search": "The Unit complete series"
+  },
+  {
+   "match": "M*A*S*H",
+   "search": "MASH complete series"
+  },
+  {
+   "match": "Maus",
+   "search": "Maus Art Spiegelman"
+  },
+  {
+   "match": "GTA VI",
+   "search": "Grand Theft Auto VI"
   }
  ]
 }
