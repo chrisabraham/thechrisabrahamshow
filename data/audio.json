@@ -209,6 +209,12 @@
   "sha256": "bf024fef5e6e7586c954b89f77e95c703c2936e3d16c68938ff9762cf5e68dd9",
   "voice": "avocado_v2:qvd_02406"
  },
+ "give-george-washington-university-its-flowers": {
+  "bytes": 7242942,
+  "duration": 903,
+  "sha256": "bc4b4035f2814144ca4367ee5dbff05d36f1a5a041e309c22a8b1ed96a257e51",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "gw-mens-rowing-alumni-night": {
   "bytes": 2226469,
   "duration": 278,
