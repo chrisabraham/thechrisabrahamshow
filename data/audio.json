@@ -467,6 +467,12 @@
   "sha256": "129b7d36bbd45126cdf41197d39b493d66188adef8758caf496f6c644f270d4b",
   "voice": "avocado_v2:qvd_02406"
  },
+ "spain-votes-europe-runs-out-of-patches": {
+  "bytes": 8562174,
+  "duration": 1067,
+  "sha256": "ec3aa11f3407e558acc207cafe3a65e64047dcb22d5a6d3adc4533bd30de6b05",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "the-abduction": {
   "bytes": 4844389,
   "duration": 605,
