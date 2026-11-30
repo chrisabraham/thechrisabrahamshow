@@ -125,6 +125,12 @@
   "sha256": "d629cb4b18e0bcaeb47e9ccbb96ce16a1f453ef997f9eb816bd38bfa94728aff",
   "voice": "avocado_v2:qvd_02406"
  },
+ "every-one-of-those-six-million-people-is-rich": {
+  "bytes": 5172606,
+  "duration": 644,
+  "sha256": "2c98714a5b438bd003ec26494be4a9ee3cbdb56315045f1bba69dc82bae199b0",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "every-superhero-is-a-jewish-story": {
   "bytes": 5732005,
   "duration": 716,
@@ -213,6 +219,12 @@
   "bytes": 4341925,
   "duration": 542,
   "sha256": "9626cf13598e71454b9be0d4978038b2612ac858c14a6b24b2c46309242748e6",
+  "voice": "avocado_v2:qvd_02406"
+ },
+ "if-the-company-cant-say-no-it-isnt-private": {
+  "bytes": 5146686,
+  "duration": 640,
+  "sha256": "2983500cd99f8801615c7bc53ac3e055286eafa0923b4003d4cd035bff44884f",
   "voice": "avocado_v2:qvd_02406"
  },
  "lawfare-forever": {
@@ -363,6 +375,12 @@
   "bytes": 9284005,
   "duration": 1160,
   "sha256": "472c94a16b6228a7342de58570b8509f15ecbc74e03348f402756ded186e36e4",
+  "voice": "avocado_v2:qvd_02406"
+ },
+ "the-age-of-consent-in-england-is-unapologetically-16": {
+  "bytes": 7119678,
+  "duration": 887,
+  "sha256": "106132cf04a3d91940959a328b8f29a3ffe8079d1c3f3b415ec902d563729c43",
   "voice": "avocado_v2:qvd_02406"
  },
  "the-asymmetry-of-grace": {
