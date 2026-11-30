@@ -3,10 +3,6 @@
  "note": "Amazon Associates links. The build links the first mention of each item on a page (show notes and transcript separately). asin = a verified product page; search = an Amazon search, for products and editions without one obvious listing. ci = match any case. Longer titles come first so they win over shorter ones.",
  "items": [
   {
-   "match": "Dissolving Illusions",
-   "search": "Dissolving Illusions: Disease, Vaccines, and the Forgotten History"
-  },
-  {
    "match": "Slow Jogging: Lose Weight, Stay Healthy, and Have Fun with Science-Based, Natural Running",
    "asin": "1510708316"
   },
@@ -302,208 +298,72 @@
    "search": "Roku"
   },
   {
-   "match": "Grand Theft Auto VI",
-   "search": "Grand Theft Auto VI"
+   "match": "Nineteen Eighty-Four",
+   "asin": "0451524934"
   },
   {
-   "match": "Georgie & Mandy's First Marriage",
-   "search": "Georgie and Mandy's First Marriage"
+   "match": "Brave New World",
+   "asin": "0060850523"
   },
   {
-   "match": "The Ballad of Songbirds and Snakes",
-   "search": "The Ballad of Songbirds and Snakes"
+   "match": "Fahrenheit 451",
+   "asin": "1451673310"
   },
   {
-   "match": "Capitalism, Socialism and Democracy",
-   "search": "Capitalism, Socialism and Democracy"
+   "match": "Zamyatin's We",
+   "asin": "081297462X"
   },
   {
-   "match": "In the Name of Women's Rights",
-   "search": "In the Name of Women's Rights Sara Farris"
+   "match": "The Trial",
+   "asin": "0805209999"
   },
   {
-   "match": "The Revolt of the Cockroach People",
-   "search": "The Revolt of the Cockroach People"
+   "match": "The Giver",
+   "asin": "0544336267"
   },
   {
-   "match": "Beverly Hills, 90210",
-   "search": "Beverly Hills 90210 complete series"
+   "match": "Welcome to the Monkey House",
+   "asin": "0385333501"
   },
   {
-   "match": "The Consolation of Philosophy",
-   "search": "The Consolation of Philosophy"
+   "match": "The Power of the Powerless",
+   "search": "The Power of the Powerless Vaclav Havel"
   },
   {
-   "match": "Conflict of the Faculties",
-   "search": "Conflict of the Faculties Kant"
+   "match": "Discourse on Voluntary Servitude",
+   "search": "Discourse on Voluntary Servitude La Boetie"
   },
   {
-   "match": "Red Dead Redemption 2",
-   "search": "Red Dead Redemption 2"
+   "match": "The Tyranny of Merit",
+   "search": "The Tyranny of Merit Michael Sandel"
   },
   {
-   "match": "Living Buddha, Living Christ",
-   "search": "Living Buddha, Living Christ"
+   "match": "Notes from Underground",
+   "search": "Notes from Underground Dostoevsky"
   },
   {
-   "match": "Grand Theft Auto 6",
-   "search": "Grand Theft Auto VI"
+   "match": "The Managerial Revolution",
+   "search": "The Managerial Revolution James Burnham"
   },
   {
-   "match": "The Wrath of Khan",
-   "search": "Star Trek II The Wrath of Khan"
+   "match": "The Revolt of the Elites",
+   "search": "The Revolt of the Elites Christopher Lasch"
   },
   {
-   "match": "God and the Astronomers",
-   "search": "God and the Astronomers"
+   "match": "Dave (1993)",
+   "search": "Dave 1993 Kevin Kline movie"
   },
   {
-   "match": "Captain America Comics",
-   "search": "Captain America Comics"
+   "match": "A Face in the Crowd",
+   "search": "A Face in the Crowd 1957 film"
   },
   {
-   "match": "The Usual Suspects",
-   "search": "The Usual Suspects"
+   "match": "The Goodness Paradox",
+   "search": "The Goodness Paradox Richard Wrangham"
   },
   {
-   "match": "Deschooling Society",
-   "search": "Deschooling Society"
-  },
-  {
-   "match": "The Last Ringbearer",
-   "search": "The Last Ringbearer"
-  },
-  {
-   "match": "Triumph of the Will",
-   "search": "Triumph of the Will"
-  },
-  {
-   "match": "The Hunger Games",
-   "search": "The Hunger Games"
-  },
-  {
-   "match": "Uncanny X-Men",
-   "search": "Uncanny X-Men"
-  },
-  {
-   "match": "Apocalypse Now",
-   "search": "Apocalypse Now"
-  },
-  {
-   "match": "The Mandalorian",
-   "search": "The Mandalorian"
-  },
-  {
-   "match": "The Good Fight",
-   "search": "The Good Fight complete series"
-  },
-  {
-   "match": "Action Comics",
-   "search": "Action Comics"
-  },
-  {
-   "match": "Breaking Bad",
-   "search": "Breaking Bad complete series"
-  },
-  {
-   "match": "The West Wing",
-   "search": "The West Wing complete series"
-  },
-  {
-   "match": "Catching Fire",
-   "search": "Catching Fire Suzanne Collins"
-  },
-  {
-   "match": "Elmer Gantry",
-   "search": "Elmer Gantry"
-  },
-  {
-   "match": "The Apprentice",
-   "search": "The Apprentice TV series"
-  },
-  {
-   "match": "Murdoch Mysteries",
-   "search": "Murdoch Mysteries"
-  },
-  {
-   "match": "Mockingjay",
-   "search": "Mockingjay Suzanne Collins"
-  },
-  {
-   "match": "The Bucket List",
-   "search": "The Bucket List movie"
-  },
-  {
-   "match": "The Good Wife",
-   "search": "The Good Wife complete series"
-  },
-  {
-   "match": "San Andreas",
-   "search": "Grand Theft Auto San Andreas"
-  },
-  {
-   "match": "Rookie Blue",
-   "search": "Rookie Blue complete series"
-  },
-  {
-   "match": "Vice City",
-   "search": "Grand Theft Auto Vice City"
-  },
-  {
-   "match": "Star Wars",
-   "search": "Star Wars"
-  },
-  {
-   "match": "Star Trek",
-   "search": "Star Trek"
-  },
-  {
-   "match": "60 Minutes",
-   "search": "60 Minutes"
-  },
-  {
-   "match": "Space Force",
-   "search": "Space Force TV series"
-  },
-  {
-   "match": "Phaedrus",
-   "search": "Phaedrus Plato"
-  },
-  {
-   "match": "Cockroaches",
-   "search": "Cockroaches Scholastique Mukasonga"
-  },
-  {
-   "match": "Hot Wheels",
-   "search": "Hot Wheels"
-  },
-  {
-   "match": "Die Hard",
-   "search": "Die Hard"
-  },
-  {
-   "match": "Columbo",
-   "search": "Columbo complete series"
-  },
-  {
-   "match": "The Unit",
-   "search": "The Unit complete series"
-  },
-  {
-   "match": "M*A*S*H",
-   "search": "MASH complete series"
-  },
-  {
-   "match": "Maus",
-   "search": "Maus Art Spiegelman"
-  },
-  {
-   "match": "GTA VI",
-   "search": "Grand Theft Auto VI"
-  },
-  {
-   "match": "The Day the Earth Stood Still",
-   "search": "The Day the Earth Stood Still 1951 film"
+   "match": "Homage to Catalonia",
+   "search": "Homage to Catalonia George Orwell"
   }
  ]
 }

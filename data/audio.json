@@ -47,12 +47,6 @@
   "sha256": "92c8c8579f56c1b26a371e43f24b75832d04d666811c236a7be8ba9454474bbb",
   "voice": "avocado_v2:qvd_02406"
  },
- "as-long-as-the-hustler-doesnt-defile-the-message": {
-  "bytes": 6812286,
-  "duration": 849,
-  "sha256": "93f20d03aa48a21e4a36846fd7cb2b342162aaf5813801452d642ffef352e4ba",
-  "voice": "avocado_v2:qvd_02406"
- },
  "ask-not-three-social-contracts": {
   "bytes": 4636453,
   "duration": 579,
@@ -63,12 +57,6 @@
   "bytes": 15324709,
   "duration": 1915,
   "sha256": "f9e1daeda8aee2ad8886ae470cc88f5ac6ef7f26d730a23f84079c315b5da8ae",
-  "voice": "avocado_v2:qvd_02406"
- },
- "blame-the-victim": {
-  "bytes": 4987134,
-  "duration": 621,
-  "sha256": "b0a9c0a3a05473f7d095330ea91cb5c9fccdbdbc39cfcf00a382ca00c61fc025",
   "voice": "avocado_v2:qvd_02406"
  },
  "blew-up-reddit-someone-elses-loss": {
@@ -119,24 +107,6 @@
   "sha256": "14aadd518f94797b3905d900f9341d61412e16388d16f65c2e5022357a59a051",
   "voice": "avocado_v2:qvd_02406"
  },
- "done-with-private-eyes": {
-  "bytes": 7902078,
-  "duration": 985,
-  "sha256": "95a0d06df9bc974388316803a717cee9014feb3367a8b8db6e15548f85879769",
-  "voice": "avocado_v2:qvd_02406"
- },
- "dont-let-the-last-through-the-door-hit-you-in-the-ass": {
-  "bytes": 8084670,
-  "duration": 1008,
-  "sha256": "50bccf055d8aea527f24eb498301ea1815b7cc919509bf05a638976f28dac448",
-  "voice": "avocado_v2:qvd_02406"
- },
- "dont-stoke-envy": {
-  "bytes": 5282046,
-  "duration": 657,
-  "sha256": "05cc65420bb87f4174fdb1bcec8a2095e2722cc8e21fe37722d6d354fd99ffc6",
-  "voice": "avocado_v2:qvd_02406"
- },
  "either-whole-or-hole": {
   "bytes": 10894885,
   "duration": 1361,
@@ -159,24 +129,6 @@
   "bytes": 4943077,
   "duration": 617,
   "sha256": "2e07dbb38822f433cf07d68dd41a7792e2d682b2aae3d87bd018cce78484b17c",
-  "voice": "avocado_v2:qvd_02406"
- },
- "everybody-knew": {
-  "bytes": 4642878,
-  "duration": 577,
-  "sha256": "65bb7e3f5fec07a53bfa7b9e1d3dbf166c9f151aa879460aef49d6f2ea05a640",
-  "voice": "avocado_v2:qvd_02406"
- },
- "everything-but-the-squeal": {
-  "bytes": 7101630,
-  "duration": 885,
-  "sha256": "d952e9e495839bfee57be54ef083df91e8cdc557147b8c272760b663c25d6a84",
-  "voice": "avocado_v2:qvd_02406"
- },
- "fact-checking-was-censorship": {
-  "bytes": 15325869,
-  "duration": 1916,
-  "sha256": "c179ed80a8437ae83cfc3c4529e192b224875c28a9036bfe8998080176e12db2",
   "voice": "avocado_v2:qvd_02406"
  },
  "ferraris-are-not-everyday-cars": {
@@ -209,24 +161,6 @@
   "sha256": "bf024fef5e6e7586c954b89f77e95c703c2936e3d16c68938ff9762cf5e68dd9",
   "voice": "avocado_v2:qvd_02406"
  },
- "give-george-washington-university-its-flowers": {
-  "bytes": 7242942,
-  "duration": 903,
-  "sha256": "bc4b4035f2814144ca4367ee5dbff05d36f1a5a041e309c22a8b1ed96a257e51",
-  "voice": "avocado_v2:qvd_02406"
- },
- "good-free-open": {
-  "bytes": 22309477,
-  "duration": 2788,
-  "sha256": "b65768f284fd499ab00744f45561963e2fbed51ecc9cf1b4f90e4d1b31432623",
-  "voice": "avocado_v2:qvd_02406"
- },
- "gta-vi-jason-and-lucia": {
-  "bytes": 12808062,
-  "duration": 1598,
-  "sha256": "e603f43d6c20586a1ed54a5e7a133f70ff36f724ba72296546199c5d0a0f8aa5",
-  "voice": "avocado_v2:qvd_02406"
- },
  "gw-mens-rowing-alumni-night": {
   "bytes": 2226469,
   "duration": 278,
@@ -257,12 +191,6 @@
   "sha256": "991689454c9f41637ce29266582fa1ca73f7a4065475bc9909ed1d4f5205f08d",
   "voice": "avocado_v2:qvd_02406"
  },
- "i-am-a-page-salesman": {
-  "bytes": 4969854,
-  "duration": 618,
-  "sha256": "8e1cd68681df841bed07036eb703a9b0319c4fefedbfcabee73b100113505f64",
-  "voice": "avocado_v2:qvd_02406"
- },
  "i-dont-hate-trump-enough": {
   "bytes": 5732197,
   "duration": 716,
@@ -275,22 +203,10 @@
   "sha256": "f57838ab592cf7ac73774ea9fab775d086ccefbb35e0e055d847ab954cc5e7a5",
   "voice": "avocado_v2:qvd_02406"
  },
- "i-only-like-the-noise-when-its-exotic": {
-  "bytes": 6405630,
-  "duration": 798,
-  "sha256": "c4ed48f811fb865c667f3ff94800441097f67d020997ad96a891dac28e510ffa",
-  "voice": "avocado_v2:qvd_02406"
- },
  "i-want-to-be-jane-goodall": {
   "bytes": 4341925,
   "duration": 542,
   "sha256": "9626cf13598e71454b9be0d4978038b2612ac858c14a6b24b2c46309242748e6",
-  "voice": "avocado_v2:qvd_02406"
- },
- "john-was-the-hype-man": {
-  "bytes": 5609982,
-  "duration": 698,
-  "sha256": "681f10f42d6793202b77f051ad99d07c6cf44659489acc69f6764e2f3cd926e2",
   "voice": "avocado_v2:qvd_02406"
  },
  "lawfare-forever": {
@@ -329,28 +245,10 @@
   "sha256": "b46a04584a015d911f45245d284c72a95d827ee11898ca7f3c0088f0290a7c27",
   "voice": "avocado_v2:qvd_02406"
  },
- "never-spare-the-one-for-the-many": {
-  "bytes": 5632638,
-  "duration": 701,
-  "sha256": "172fdf36b844923f53aa73138a35b1f0f81ddfe0469121fbdc7c7a54924e2d6b",
-  "voice": "avocado_v2:qvd_02406"
- },
  "nine-years-of-slow-jogging-on-reddit": {
   "bytes": 4222693,
   "duration": 527,
   "sha256": "f809f3f052992c8db241efc24ba546ff2960ba819ebfe9a4c43f5a7ec8085b9b",
-  "voice": "avocado_v2:qvd_02406"
- },
- "nobody-grades-the-homework": {
-  "bytes": 6190974,
-  "duration": 771.504,
-  "sha256": "77f12d972bd4747a8e4f422f022727e0c007c1e3feded42e8a172fe7e423d7ca",
-  "voice": "avocado_v2:qvd_02406"
- },
- "nobody-grows-up-in-a-postcard": {
-  "bytes": 5069694,
-  "duration": 631.344,
-  "sha256": "e06adbd794b8d3fc956c3f8990355ee81b18c145893b16a1a1debebc0da61142",
   "voice": "avocado_v2:qvd_02406"
  },
  "nobody-pays-a-proportion": {
@@ -369,12 +267,6 @@
   "bytes": 7279333,
   "duration": 909,
   "sha256": "124ad23f0903d9d5ed7a6422d68a95190c5411b34668bd5e1adf54f47e20fd18",
-  "voice": "avocado_v2:qvd_02406"
- },
- "one-man-playing-chess-against-himself": {
-  "bytes": 5079486,
-  "duration": 632.568,
-  "sha256": "9731947ffe8d0b3599d1ac7e6649d9b645ecbaf57c89c2467a1026d10523852b",
   "voice": "avocado_v2:qvd_02406"
  },
  "pity-and-locks": {
@@ -413,18 +305,6 @@
   "sha256": "29f2813e248ba66c38a8dea014405f18d1452672972936db39d7ff395163f45c",
   "voice": "avocado_v2:qvd_02406"
  },
- "prosecute-your-friends-first": {
-  "bytes": 5386110,
-  "duration": 670,
-  "sha256": "056f446c9bab7dea6e88991bd482e1df71141b691d15e50ddf5d1ee7e20f94bf",
-  "voice": "avocado_v2:qvd_02406"
- },
- "putin-has-showed-restraint": {
-  "bytes": 5273598,
-  "duration": 656,
-  "sha256": "7243b11415b93f62b1c74bbf96ab7cec5b9c72100c91eae4b07e29dc24907ee4",
-  "voice": "avocado_v2:qvd_02406"
- },
  "reacher-and-bolan": {
   "bytes": 2182501,
   "duration": 272,
@@ -441,12 +321,6 @@
   "bytes": 5212069,
   "duration": 651,
   "sha256": "5a2c6a8a2dadcdb8e34f6ca9a5b0bd65a0ff2d7de68d41c5b6cf53c1edcb7cf2",
-  "voice": "avocado_v2:qvd_02406"
- },
- "running-behind-the-coal-cars": {
-  "bytes": 4371198,
-  "duration": 544,
-  "sha256": "833f7fd5c9229bf016eae61337e1db034f0b20e373abbaab76b71b3cc536ea9c",
   "voice": "avocado_v2:qvd_02406"
  },
  "saving-pagan-babies": {
@@ -467,22 +341,10 @@
   "sha256": "de6d693c1235dadcf759ec086554e94bdb01cd49613a5a6142c2412cc33f55ae",
   "voice": "avocado_v2:qvd_02406"
  },
- "shepherds-arent-edc-theyre-ems": {
-  "bytes": 4719294,
-  "duration": 587.5,
-  "sha256": "8f0090b7238ee6f4aef9c77f6358a1c4cde2faf442e6dd5d664d518ff8fa04f1",
-  "voice": "avocado_v2:qvd_02406"
- },
  "someone-elses-war": {
   "bytes": 5945598,
   "duration": 741,
   "sha256": "129b7d36bbd45126cdf41197d39b493d66188adef8758caf496f6c644f270d4b",
-  "voice": "avocado_v2:qvd_02406"
- },
- "spain-votes-europe-runs-out-of-patches": {
-  "bytes": 12423486,
-  "duration": 1550,
-  "sha256": "1494888c486d8e82949d53df6d9dde52912f2742fd35ecd5f99fe4cd2fe6defa",
   "voice": "avocado_v2:qvd_02406"
  },
  "the-abduction": {
@@ -495,12 +357,6 @@
   "bytes": 9284005,
   "duration": 1160,
   "sha256": "472c94a16b6228a7342de58570b8509f15ecbc74e03348f402756ded186e36e4",
-  "voice": "avocado_v2:qvd_02406"
- },
- "the-american-dream-is-a-dissatisfaction-machine": {
-  "bytes": 4993278,
-  "duration": 621,
-  "sha256": "7337bb011996dccce68beac5df52aaee35bd25520f800201b7c711e7ca4b8ea8",
   "voice": "avocado_v2:qvd_02406"
  },
  "the-asymmetry-of-grace": {
@@ -525,12 +381,6 @@
   "bytes": 5036773,
   "duration": 629,
   "sha256": "c6ba1e79bb6341d8468553eaaf95012c8959ceaa55a629b88d505fa449381959",
-  "voice": "avocado_v2:qvd_02406"
- },
- "the-deer-are-coming-out-of-the-woods": {
-  "bytes": 7527486,
-  "duration": 938,
-  "sha256": "5df1735c885aa82c219a6f0fdb06a2985d2719014c87f12ab33659e4f9b3ca93",
   "voice": "avocado_v2:qvd_02406"
  },
  "the-distress-standard": {
@@ -605,12 +455,6 @@
   "sha256": "efae83f821b5489d57ef0949b2156b57f0fe249929c0c8ba02c59fe699f25560",
   "voice": "avocado_v2:qvd_02406"
  },
- "the-knee-jerks-in-madrid": {
-  "bytes": 6531006,
-  "duration": 814,
-  "sha256": "2e567e9a528c73e6aea6579d5da221da55b65036c648e378b64a1f5509d40458",
-  "voice": "avocado_v2:qvd_02406"
- },
  "the-loan-is-called": {
   "bytes": 3837733,
   "duration": 479,
@@ -677,12 +521,6 @@
   "sha256": "b722f4a13571cea359a6509e72b28f1a4d1f788c5c243725f8bdb2dd4b6c1bfe",
   "voice": "avocado_v2:qvd_02406"
  },
- "the-unholy-priesthood": {
-  "bytes": 7533630,
-  "duration": 939,
-  "sha256": "450eb07ea63128d03d3a77428cd1211f2a94b6985d40a55d3788e90e494d61f0",
-  "voice": "avocado_v2:qvd_02406"
- },
  "the-window-moved-i-stayed-put": {
   "bytes": 7337317,
   "duration": 917,
@@ -713,12 +551,6 @@
   "sha256": "0863ef35646e3aeb76a8f5b3614e2afec1afe1505651453292030fc0f0aacacc",
   "voice": "avocado_v2:qvd_02406"
  },
- "turtlenecks-all-the-way-down": {
-  "bytes": 4340670,
-  "duration": 540,
-  "sha256": "dd2e394acc2b97f22395b55fae2d53749805b2e6d70e9b730192a7a80fcf06d3",
-  "voice": "avocado_v2:qvd_02406"
- },
  "two-goldfish-one-notebook": {
   "bytes": 4632805,
   "duration": 579,
@@ -743,16 +575,10 @@
   "sha256": "b7f83abeaee80b44f0576aaeca13a8c3a362856dd67306f9974fac2d7b3ae51b",
   "voice": "avocado_v2:qvd_02406"
  },
- "who-says-your-blood-is-redder": {
-  "bytes": 9339966,
-  "duration": 1165,
-  "sha256": "485eedf3363e4a5df958ef48bb7711088f29978fb2ef9a3671a043a4deedee03",
-  "voice": "avocado_v2:qvd_02406"
- },
- "why-does-nobody-call-them-scabs": {
-  "bytes": 7186302,
-  "duration": 895,
-  "sha256": "e50596a37d79590005dc2ef471a5c67670a76aa20077f27264d0d115ff3e2ef6",
+ "which-came-first-the-hitler-or-the-egg": {
+  "bytes": 24293605,
+  "duration": 3036,
+  "sha256": "65e22eb7a95d70d84d78efe7fd3db1780d875265d6ee8fbc6f805fd7bce7b5ec",
   "voice": "avocado_v2:qvd_02406"
  },
  "why-i-didnt-vote-on-tuesday": {
@@ -765,18 +591,6 @@
   "bytes": 6539749,
   "duration": 817,
   "sha256": "094dd2a5fc2ed402f54626b2189a2bb992bb46657ea58bf6fa42007d61a7306b",
-  "voice": "avocado_v2:qvd_02406"
- },
- "winning-the-battles-losing-the-wars": {
-  "bytes": 4667070,
-  "duration": 581,
-  "sha256": "ffe04969e51f519411502e091ebb4d9a3418390843d66db9bbb5b358efd98c55",
-  "voice": "avocado_v2:qvd_02406"
- },
- "yankee-doodle": {
-  "bytes": 7823742,
-  "duration": 975,
-  "sha256": "cb42f1d0beabf349c2b06e3e55ca82ffeae8d49ac3312d29fea373ea4f834ef1",
   "voice": "avocado_v2:qvd_02406"
  },
  "yes-in-your-backyard": {
@@ -801,18 +615,6 @@
   "bytes": 7047781,
   "duration": 880,
   "sha256": "0f9225ba01442f6e87c1cfd0fd567f625e9e28eab6847122096aee8324738d72",
-  "voice": "avocado_v2:qvd_02406"
- },
- "you-would-just-laugh": {
-  "bytes": 5537598,
-  "duration": 689,
-  "sha256": "b0204940a88bcb83f3a405abfb2d1894be34dec20c93c2af0aa591d16b911d4d",
-  "voice": "avocado_v2:qvd_02406"
- },
- "your-baseline-is-somebody-elses-bucket-list": {
-  "bytes": 5039934,
-  "duration": 627,
-  "sha256": "c0c71913e5253b32e7acef19c7ea67bb95281a766970db32bad68eb0ddda131e",
   "voice": "avocado_v2:qvd_02406"
  }
 }
