@@ -500,6 +500,10 @@
   {
    "match": "GTA VI",
    "search": "Grand Theft Auto VI"
+  },
+  {
+   "match": "The Day the Earth Stood Still",
+   "search": "The Day the Earth Stood Still 1951 film"
   }
  ]
 }

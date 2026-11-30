@@ -275,6 +275,12 @@
   "sha256": "f57838ab592cf7ac73774ea9fab775d086ccefbb35e0e055d847ab954cc5e7a5",
   "voice": "avocado_v2:qvd_02406"
  },
+ "i-only-like-the-noise-when-its-exotic": {
+  "bytes": 6463806,
+  "duration": 805,
+  "sha256": "f3eece2ce7ee4f3ae9d572ff45e2e57f9c44c34ec8fc529b2f080434987826b4",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "i-want-to-be-jane-goodall": {
   "bytes": 4341925,
   "duration": 542,
