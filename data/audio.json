@@ -503,6 +503,12 @@
   "sha256": "dcb936e5d32a35e45da508dac4a18afbf6f10ec8e86a84ca888c3da623a4e224",
   "voice": "avocado_v2:qvd_02406"
  },
+ "the-second-amendment-is-the-canary-in-the-coal-mine": {
+  "bytes": 17530213,
+  "duration": 2191,
+  "sha256": "2cf282cbfdaa7db781a1b84afef702edf569dcda1eabe8295e7c23a723c2940b",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "the-short-leash": {
   "bytes": 4394917,
   "duration": null,
