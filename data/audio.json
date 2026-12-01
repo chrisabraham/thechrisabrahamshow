@@ -101,6 +101,12 @@
   "sha256": "624522b923e0499cc3df4ca18172568c0089aa8ab0e6d21de83dcc4ac13817be",
   "voice": "avocado_v2:qvd_02406"
  },
+ "cowboy-plumage": {
+  "bytes": 3058878,
+  "duration": 379,
+  "sha256": "e2313a235e43c0a152d20beb4969b7ed5f67f8558f4b26647f24ff5936f36131",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "curvature-is-always-over-there": {
   "bytes": 4570981,
   "duration": 571,
@@ -291,6 +297,12 @@
   "bytes": 4342309,
   "duration": 542,
   "sha256": "e1c6bdddecb59f11b750e25cabfd1c042b7ffd2a43aa8bad628610c0a484e7f4",
+  "voice": "avocado_v2:qvd_02406"
+ },
+ "politeness-is-a-residue": {
+  "bytes": 2720190,
+  "duration": 337,
+  "sha256": "b2132c2bd92ffd7487eb86b32dd81414143e400f8fce1e652cdcaeab9f8679ab",
   "voice": "avocado_v2:qvd_02406"
  },
  "private-eyes-better-man": {
@@ -549,6 +561,12 @@
   "bytes": 5715493,
   "duration": 714,
   "sha256": "b722f4a13571cea359a6509e72b28f1a4d1f788c5c243725f8bdb2dd4b6c1bfe",
+  "voice": "avocado_v2:qvd_02406"
+ },
+ "the-waikiki-mask": {
+  "bytes": 3518334,
+  "duration": 437,
+  "sha256": "6f9a497abd81bfa184d4d2395d60c70c76a84461de1e60bb56b0b01765ecf915",
   "voice": "avocado_v2:qvd_02406"
  },
  "the-window-moved-i-stayed-put": {
