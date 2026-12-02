@@ -647,6 +647,12 @@
   "sha256": "65e22eb7a95d70d84d78efe7fd3db1780d875265d6ee8fbc6f805fd7bce7b5ec",
   "voice": "avocado_v2:qvd_02406"
  },
+ "why-do-you-keep-voting-against-your-own-best-interest": {
+  "bytes": 3922110,
+  "duration": 488,
+  "sha256": "2201bac400cff6c45b0d0e9f1edb35691c564a684230b04ae8944a418f9488e7",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "why-i-didnt-vote-on-tuesday": {
   "bytes": 5005477,
   "duration": null,
