@@ -317,6 +317,12 @@
   "sha256": "124ad23f0903d9d5ed7a6422d68a95190c5411b34668bd5e1adf54f47e20fd18",
   "voice": "avocado_v2:qvd_02406"
  },
+ "of-course-i-am": {
+  "bytes": 3584382,
+  "duration": 445,
+  "sha256": "e8a0ca40a9a1054e411ab60e4e3e63b156005ee73274527edd63ece8a8026ddb",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "pity-and-locks": {
   "bytes": 4342309,
   "duration": 542,
