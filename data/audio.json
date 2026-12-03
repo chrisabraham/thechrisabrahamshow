@@ -239,6 +239,12 @@
   "sha256": "2983500cd99f8801615c7bc53ac3e055286eafa0923b4003d4cd035bff44884f",
   "voice": "avocado_v2:qvd_02406"
  },
+ "in-praise-of-the-slumlord": {
+  "bytes": 11146029,
+  "duration": 1393.2,
+  "sha256": "595e5e4bdc3c608dff20d38aefc757edecdcc5a97ec012ecb71fcf78150e1de6",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "lawfare-forever": {
   "bytes": 3945829,
   "duration": 493,
