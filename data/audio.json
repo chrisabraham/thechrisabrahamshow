@@ -55,7 +55,7 @@
  },
  "ask-not-three-social-contracts": {
   "bytes": 4636453,
-  "duration": 580,
+  "duration": 579,
   "sha256": "5f284e3ed38784b6aee25b2b504054431a6da9d397755d499b779d92e1251726",
   "voice": "avocado_v2:qvd_02406"
  },
@@ -84,8 +84,8 @@
   "voice": "avocado_v2:qvd_02406"
  },
  "bucket-lists-are-for-poor-people": {
-  "bytes": 4318317,
-  "duration": 540,
+  "bytes": 4359397,
+  "duration": 545,
   "sha256": "194ef7abdaf68c2a29fb04cc96eb301f3fe993ab3cc7d757cff2ae4428029ba3",
   "voice": "avocado_v2:qvd_02406"
  },
@@ -301,7 +301,7 @@
  },
  "nothing-expires": {
   "bytes": 7279333,
-  "duration": 910,
+  "duration": 909,
   "sha256": "124ad23f0903d9d5ed7a6422d68a95190c5411b34668bd5e1adf54f47e20fd18",
   "voice": "avocado_v2:qvd_02406"
  },
@@ -395,12 +395,6 @@
   "sha256": "562ebeed5298248d29de9549dabfd341cef7c2acffa2c13cd79c5922310d2f40",
   "voice": "avocado_v2:qvd_02406"
  },
- "ten-days-on-hallow": {
-  "bytes": 3449517,
-  "duration": 431,
-  "sha256": "5739e94406beaa335d4de05d23364bfdaa2539672cfe8eaf0653e334bc833fff",
-  "voice": "avocado_v2:qvd_02406"
- },
  "the-abduction": {
   "bytes": 4844389,
   "duration": 605,
@@ -435,12 +429,6 @@
   "bytes": 5928126,
   "duration": 738,
   "sha256": "7c67af5f92d626d4c245aa768acefaf5116e54ae6d0995da5746ff1f676ef758",
-  "voice": "avocado_v2:qvd_02406"
- },
- "the-catastrophe-catalogue": {
-  "bytes": 7250349,
-  "duration": 906,
-  "sha256": "e1c4d467404435202e43a7074bbed8301a88171cc97cca1755a35e80843e6a9a",
   "voice": "avocado_v2:qvd_02406"
  },
  "the-death-of-the-author-was-a-custody-grab": {
@@ -563,12 +551,6 @@
   "sha256": "98913c5f1e7fb1760054076489f91d5dda6f472041b2c885e994189d0c0147f7",
   "voice": "avocado_v2:qvd_02406"
  },
- "the-protest-is-a-5k-now": {
-  "bytes": 4631853,
-  "duration": 579,
-  "sha256": "88995e43c82a626972af8432b590ce585559819fecf30e46d409e1bbbdfdad8b",
-  "voice": "avocado_v2:qvd_02406"
- },
  "the-runway": {
   "bytes": 4556005,
   "duration": 569,
@@ -603,12 +585,6 @@
   "bytes": 5715493,
   "duration": 714,
   "sha256": "b722f4a13571cea359a6509e72b28f1a4d1f788c5c243725f8bdb2dd4b6c1bfe",
-  "voice": "avocado_v2:qvd_02406"
- },
- "the-trust-fall": {
-  "bytes": 12234285,
-  "duration": 1529,
-  "sha256": "6edc2923b7094e0151c112890030391470dc5ebaf265efcf8c263eb50e1266bd",
   "voice": "avocado_v2:qvd_02406"
  },
  "the-waikiki-mask": {
@@ -677,6 +653,12 @@
   "sha256": "b7f83abeaee80b44f0576aaeca13a8c3a362856dd67306f9974fac2d7b3ae51b",
   "voice": "avocado_v2:qvd_02406"
  },
+ "where-america-meets-the-police": {
+  "bytes": 3882861,
+  "duration": 485,
+  "sha256": "5b98762c016fce1a05873f7a7206c1c0d09a998c343a96cbd8827459d4f54b02",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "which-came-first-the-hitler-or-the-egg": {
   "bytes": 24293605,
   "duration": 3036,
@@ -701,22 +683,10 @@
   "sha256": "094dd2a5fc2ed402f54626b2189a2bb992bb46657ea58bf6fa42007d61a7306b",
   "voice": "avocado_v2:qvd_02406"
  },
- "why-would-anyone-want-it-to-end": {
-  "bytes": 4580005,
-  "duration": 572,
-  "sha256": "c86ab6041140a5af99851d284ff7df510a05f6dedeab6af497b87d996e47b3cd",
-  "voice": "avocado_v2:qvd_02406"
- },
  "yes-in-your-backyard": {
   "bytes": 20832805,
   "duration": 2604,
   "sha256": "9971015cf0d8e37777fa71fbcf5ae58073a413e3e8120112c2e335f1e1a76096",
-  "voice": "avocado_v2:qvd_02406"
- },
- "you-cant-sell-pathetic": {
-  "bytes": 10119781,
-  "duration": 1265,
-  "sha256": "058c03f39306ca7b38d6da423acf85b44bee769d74e2f320c6065047312b0d9a",
   "voice": "avocado_v2:qvd_02406"
  },
  "you-dont-have-to-be-homeless-in-dc": {
