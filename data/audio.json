@@ -107,6 +107,12 @@
   "sha256": "624522b923e0499cc3df4ca18172568c0089aa8ab0e6d21de83dcc4ac13817be",
   "voice": "avocado_v2:qvd_02406"
  },
+ "compelled-speech-be-nice-laws": {
+  "bytes": 16946349,
+  "duration": 2118.3,
+  "sha256": "8268baf7ffbb105fed8724835cdc95cf1d4ae2cc87aed28ab5a8ab8bd663034c",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "cowboy-plumage": {
   "bytes": 3058878,
   "duration": 379,
