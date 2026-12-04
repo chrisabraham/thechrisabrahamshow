@@ -113,6 +113,12 @@
   "sha256": "8268baf7ffbb105fed8724835cdc95cf1d4ae2cc87aed28ab5a8ab8bd663034c",
   "voice": "avocado_v2:qvd_02406"
  },
+ "concord-snitch-line": {
+  "bytes": 2791341,
+  "duration": 348.9,
+  "sha256": "f2f7e6e38ac42a08d9408661c1fbb689779b6524b1205b02bc383f4e7d23a72b",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "cowboy-plumage": {
   "bytes": 3058878,
   "duration": 379,
