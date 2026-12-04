@@ -563,6 +563,12 @@
   "sha256": "efae83f821b5489d57ef0949b2156b57f0fe249929c0c8ba02c59fe699f25560",
   "voice": "avocado_v2:qvd_02406"
  },
+ "the-kids-were-adults": {
+  "bytes": 6608685,
+  "duration": 826.1,
+  "sha256": "9b859e5baaf04dab45187c711582082263e358693b24f48e82c9b5462f262c5a",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "the-loan-is-called": {
   "bytes": 3837733,
   "duration": 479,
