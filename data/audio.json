@@ -311,6 +311,12 @@
   "sha256": "5fad9476d1ad496c1616fc6955ede0a3f768b9dcdfd1af7efdda2d8b8436221f",
   "voice": "avocado_v2:qvd_02406"
  },
+ "not-a-crime-story": {
+  "bytes": 6850797,
+  "duration": 856.3,
+  "sha256": "89a632078f25eaf49ed55c3ef1937c60529aa96bdc6f1d036004d08ccfcfd231",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "not-before-twenty-six": {
   "bytes": 3855981,
   "duration": 482.0,
