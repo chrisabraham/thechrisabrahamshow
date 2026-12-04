@@ -257,6 +257,12 @@
   "sha256": "5df4d298fae74fb0709fca6e2667e74d15c88276def7a35e09bd021daefe24e2",
   "voice": "avocado_v2:qvd_02406"
  },
+ "late-stage-ants-late-stage-grasshoppers": {
+  "bytes": 1237485,
+  "duration": 154.7,
+  "sha256": "d3988ca53101c27594c0bde5d19a536dee344fc19350ce171f1d8cf8cb46b73c",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "lawfare-forever": {
   "bytes": 3945829,
   "duration": 493,
