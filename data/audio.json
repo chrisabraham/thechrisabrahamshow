@@ -437,6 +437,12 @@
   "sha256": "106132cf04a3d91940959a328b8f29a3ffe8079d1c3f3b415ec902d563729c43",
   "voice": "avocado_v2:qvd_02406"
  },
+ "the-army-you-have": {
+  "bytes": 7198701,
+  "duration": 899.8,
+  "sha256": "21b62e4543d0939518611649f5a531667ba23e1d6b3d77992c85d08ba1fc4ac3",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "the-asymmetry-of-grace": {
   "bytes": 6791845,
   "duration": 848,
