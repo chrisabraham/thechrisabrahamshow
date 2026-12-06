@@ -65,6 +65,12 @@
   "sha256": "5f284e3ed38784b6aee25b2b504054431a6da9d397755d499b779d92e1251726",
   "voice": "avocado_v2:qvd_02406"
  },
+ "attackers-are-lazy": {
+  "bytes": 11798829,
+  "duration": 737.4,
+  "sha256": "406248892e69280b7e537c30b2dbe9b4318e17f84903cbb52af8106af7a3cedf",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "authoritarianism-is-a-we-statement": {
   "bytes": 10773054,
   "duration": 1344,
