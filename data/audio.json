@@ -833,6 +833,12 @@
   "sha256": "bbeea8f889a3cca95d9ddbb38c33a68469af8c01385f2e842c198b535de16d48",
   "voice": "avocado_v2:qvd_02406"
  },
+ "the-kings-venison": {
+  "bytes": 10937214,
+  "duration": 682,
+  "sha256": "a210023b229a29c5752951e9d49a3f5d98f2bcdd44bcbf3aaf0a06f9c169f9f0",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "the-knee-jerks-in-madrid": {
   "bytes": 13558782,
   "duration": 846,
