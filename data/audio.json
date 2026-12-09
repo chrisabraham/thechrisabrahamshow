@@ -413,6 +413,12 @@
   "sha256": "8baa688b49e07f6348318f83a1ee72d88e4857559a25b0210a921ce6cbadaafe",
   "voice": "avocado_v2:qvd_02406"
  },
+ "more-flawed-than-heroic": {
+  "bytes": 7880574,
+  "duration": 491,
+  "sha256": "b990356610439f3073e36ae2b1ff9be3ca79959ab157457930c2187b16a47446",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "motherships-pancake-cities-with-air": {
   "bytes": 3062718,
   "duration": 380,
