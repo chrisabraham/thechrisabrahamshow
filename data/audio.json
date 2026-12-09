@@ -785,12 +785,6 @@
   "sha256": "2b0effa9436c0f936315f7f255f3ea949553826392628e7abf7e11eb230e3307",
   "voice": "avocado_v2:qvd_02406"
  },
- "the-free-cafe": {
-  "bytes": 9358590,
-  "duration": 583,
-  "sha256": "d6e3883b843fbadaa13c32944396c4ed1ff60b9555d3b7769bccdcf03e61d44a",
-  "voice": "avocado_v2:qvd_02406"
- },
  "the-glass-jaw-of-democracy": {
   "bytes": 8433150,
   "duration": 525,
@@ -927,6 +921,12 @@
   "bytes": 15552798,
   "duration": 1294,
   "sha256": "9784ab577e21257ace8a8695f46d0e03b1489ce728dc061ebe659bf0f1995c11",
+  "voice": "avocado_v2:qvd_02406"
+ },
+ "the-taste-of-human-flesh": {
+  "bytes": 8838654,
+  "duration": 551,
+  "sha256": "44eb9d060d202e5c27568ef296421d8f660bb23600c588de36848061e1cb73ed",
   "voice": "avocado_v2:qvd_02406"
  },
  "the-trellis-not-the-vine": {
