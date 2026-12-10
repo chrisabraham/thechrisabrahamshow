@@ -371,6 +371,12 @@
   "sha256": "c46da2b8506cfef2c3f31132583dc7086cbebba2d019d2b45a0e8562506986d5",
   "voice": "avocado_v2:qvd_02406"
  },
+ "it-was-never-the-thousand": {
+  "bytes": 6372222,
+  "duration": 397,
+  "sha256": "5c2f2ffe84eeaf9a43ccdebd190713f857c62bdaf48fa33acd320786a9cef76c",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "john-was-the-hype-man": {
   "bytes": 11691774,
   "duration": 729,
