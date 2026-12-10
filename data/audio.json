@@ -965,6 +965,12 @@
   "sha256": "450eb07ea63128d03d3a77428cd1211f2a94b6985d40a55d3788e90e494d61f0",
   "voice": "avocado_v2:qvd_02406"
  },
+ "the-unshaken-room": {
+  "bytes": 16477182,
+  "duration": 1028,
+  "sha256": "9ae245c9eae42cdf291b77e091da3ec5a3abc7a85783743f546af167af7d8b43",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "the-veto": {
   "bytes": 13384062,
   "duration": 835,
