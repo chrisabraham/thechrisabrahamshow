@@ -1084,6 +1084,17 @@ AUDIO_MANIFEST = os.path.join(DATA, "audio.json")
 # sources stay keyed to their MP3s in data/audio/<slug>.txt.
 ARTICLE_VOICE = "avocado_v2:qvd_02406"
 TTS_BIN = os.environ.get("TCAS_TTS", "/opt/hatch/bin/tts")
+# Article narration is OFF, permanently (Chris' order, Dec 10 2026: every
+# per-article narration MP3 was scrubbed from the site; the articles stand
+# on their text alone). This gate covers ARTICLE narration only — the
+# podcast itself is untouched: it is hosted on Anchor/Spotify, and this
+# site's podcast.xml mirror and episode pages are preserved. With
+# ARTICLE_AUDIO False, ensure_article_audio is a no-op, no narration MP3
+# is ever rendered, and — because article players and article-feed
+# enclosures key off the MP3 files' existence — no article page or
+# article feed carries narration audio. Do not re-enable without Chris'
+# direct order.
+ARTICLE_AUDIO = False
 
 
 def cdata(s):
@@ -1120,6 +1131,8 @@ def ensure_article_audio(arts):
     re-rendering in another voice. Article audio only ever touches article
     pages and the articles feed; episode pages play the Anchor enclosure
     and nothing else."""
+    if not ARTICLE_AUDIO:
+        return {}
     manifest = {}
     if os.path.exists(AUDIO_MANIFEST):
         manifest = json.load(open(AUDIO_MANIFEST))
@@ -1358,9 +1371,9 @@ def articles_feed(show, arts, manifest, self_name=ARTICLES_FEED):
     newest = arts[0]["when"] if arts else datetime.datetime.now(TZ)
     art = SITE + "/assets/images/show.jpg"
     channel = [
-        "<title>%s</title>" % cdata(NAME + " — Articles (Audio)"),
+        "<title>%s</title>" % cdata(NAME + " — Articles"),
         "<link>%s/articles.html</link>" % SITE,
-        "<description>%s</description>" % cdata("The shadow edition of The Chris Abraham Show: the written articles, served locally; the podcast itself lives with the providers. Every article from thechrisabrahamshow.com is here in full text, and the newest ones are read aloud. Subscribing at Spotify, Apple, or any podcast provider gets you the actual show; this feed is the site's own shadow, carrying the writing."),
+        "<description>%s</description>" % cdata("The shadow edition of The Chris Abraham Show: the written articles, served locally; the podcast itself lives with the providers. Every article from thechrisabrahamshow.com is here in full text. Subscribing at Spotify, Apple, or any podcast provider gets you the actual show; this feed is the site's own shadow, carrying the writing."),
         "<language>%s</language>" % e(show.get("language") or "en"),
         "<copyright>%s</copyright>" % e(show.get("copyright") or AUTHOR),
         "<lastBuildDate>%s</lastBuildDate>" % rfc822(newest),
@@ -1369,7 +1382,7 @@ def articles_feed(show, arts, manifest, self_name=ARTICLES_FEED):
         "<itunes:owner><itunes:name>%s</itunes:name><itunes:email>%s</itunes:email></itunes:owner>" % (e(show.get("owner_name") or AUTHOR), e(show.get("owner_email") or "cja@well.com")),
         "<itunes:explicit>%s</itunes:explicit>" % e(show.get("explicit") or "false"),
         '<itunes:image href="%s"/>' % art,
-        "<image><url>%s</url><title>%s</title><link>%s/articles.html</link></image>" % (art, e(NAME + " — Articles (Audio)"), SITE),
+        "<image><url>%s</url><title>%s</title><link>%s/articles.html</link></image>" % (art, e(NAME + " — Articles"), SITE),
         "<podcast:medium>blog</podcast:medium>",
         "<podcast:guid>%s</podcast:guid>" % FEED_GUID,
     ]
@@ -1406,8 +1419,8 @@ def articles_atom(show, arts, manifest):
     newest = arts[0]["when"] if arts else datetime.datetime.now(TZ)
     head = ['<?xml version="1.0" encoding="UTF-8"?>',
             '<feed xmlns="http://www.w3.org/2005/Atom">',
-            "<title>%s</title>" % e(NAME + " — Articles (Audio)"),
-            "<subtitle>%s</subtitle>" % e("The shadow edition of The Chris Abraham Show: the written articles, served locally; the podcast itself lives with the providers. Every article in full text, and the newest ones read aloud."),
+            "<title>%s</title>" % e(NAME + " — Articles"),
+            "<subtitle>%s</subtitle>" % e("The shadow edition of The Chris Abraham Show: the written articles, served locally; the podcast itself lives with the providers. Every article in full text."),
             '<link rel="self" type="application/atom+xml" href="%s/atom.xml"/>' % SITE,
             '<link rel="alternate" type="text/html" href="%s/articles.html"/>' % SITE,
             "<id>%s/atom.xml</id>" % SITE,
@@ -1988,7 +2001,7 @@ def build(show, eps):
     write("robots.txt", ROBOTS % SITE)
     lines = ["# %s" % NAME, "", "> %s" % show_desc, "",
              "Chris Abraham's podcast, %d episodes from %s to %s. Each episode page has the audio, show notes and, where Spotify has made one, a full transcript." % (total, nice(when(first)), nice(when(latest))),
-             "", "## Pages", "", "- [About](%s/about.html): where to listen and subscribe" % SITE, "- [Archives](%s/archives.html): every episode" % SITE, "- [Articles](%s/articles.html): written articles by the show's authors" % SITE, "- [Authors](%s/authors.html): everyone who writes here, with a page and an article list each" % SITE, "- [Articles feed](%s/articles.xml): the shadow edition — every article in one RSS feed, full text, each one also read aloud" % SITE, "- [Podcast feed](%s/podcast.xml): the show itself, mirrored from Spotify for Creators — the same episodes with the original audio, for any podcast app" % SITE, "- [Index](%s/show-index.html): people, places, and subjects, with the episodes where each appears" % SITE,
+             "", "## Pages", "", "- [About](%s/about.html): where to listen and subscribe" % SITE, "- [Archives](%s/archives.html): every episode" % SITE, "- [Articles](%s/articles.html): written articles by the show's authors" % SITE, "- [Authors](%s/authors.html): everyone who writes here, with a page and an article list each" % SITE, "- [Articles feed](%s/articles.xml): the shadow edition — every article in one RSS feed, full text" % SITE, "- [Podcast feed](%s/podcast.xml): the show itself, mirrored from Spotify for Creators — the same episodes with the original audio, for any podcast app" % SITE, "- [Index](%s/show-index.html): people, places, and subjects, with the episodes where each appears" % SITE,
              "- [Full show notes](%s/llms-full.txt): every episode's notes in one plain text file" % SITE, "", "## Episodes", ""]
     lines += ["- [%s](%s/%s): %s%s" % (ep["title"], SITE, ep["path"], nice(when(ep)), ", " + clock(seconds(ep["duration"])) if seconds(ep["duration"]) else "") for ep in reversed(eps)]
     if arts:
