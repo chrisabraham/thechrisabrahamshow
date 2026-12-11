@@ -239,6 +239,12 @@
   "sha256": "75079896a3afcab487f106bdba2d14e3eba48286b5f4631e3c7b428dafec1326",
   "voice": "avocado_v2:qvd_02406"
  },
+ "follow-the-medicine": {
+  "bytes": 7808382,
+  "duration": 486,
+  "sha256": "e18b9c45f3f078a09393dcfc1a1f3d36f73a52a2d4dab0eab38fe0115e117190",
+  "voice": "avocado_v2:qvd_02406"
+ },
  "freaking-awesome-at-math": {
   "bytes": 3266341,
   "duration": 408,
