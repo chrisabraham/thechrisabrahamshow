@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1280" viewBox="0 0 1920 1280">
+<title>The Long Con, by Eunice</title>
+<desc>Black and amber ink doodle: a fortune teller in a tall pointed funny hat sits at a round table, hands hovering over a glowing crystal ball; inside the ball a tiny door stands open with prize envelopes above it and small figures walking in; prize letters and a coiled rope lie on the table, and the rope runs across the floor to a tall barred door, where three small figures walk toward it along a dotted path; a drawer beside the table stands open with a paper sticking out.</desc>
+<rect x="0" y="0" width="1920" height="1280" fill="#f8efdb"/>
+<ellipse cx="900" cy="600" rx="330" ry="330" fill="#b45309" opacity="0.10"/>
+<ellipse cx="1560" cy="760" rx="280" ry="300" fill="#b45309" opacity="0.10"/>
+<g fill="none" stroke="#2b2118" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+  <!-- ===== sparkles around the hat and the ball ===== -->
+  <path d="M420 180 L420 240 M390 210 L450 210" stroke="#b45309" stroke-width="6"/>
+  <path d="M1180 250 L1180 300 M1155 275 L1205 275" stroke="#b45309" stroke-width="6"/>
+  <path d="M640 130 L640 170 M620 150 L660 150" stroke="#b45309" stroke-width="5"/>
+  <circle cx="1120" cy="380" r="7" stroke="#b45309" stroke-width="5"/>
+  <circle cx="380" cy="330" r="7" stroke="#b45309" stroke-width="5"/>
+  <!-- ===== the fortune teller ===== -->
+  <!-- the funny hat: tall cone, bent tip, amber band, a star -->
+  <path d="M330 430 L420 150 Q 432 108 478 128 Q 440 160 452 205 L545 430 Z"/>
+  <path d="M322 430 Q 437 396 552 430" stroke-width="9"/>
+  <path d="M352 372 Q 437 344 522 372" stroke="#b45309" stroke-width="10"/>
+  <path d="M437 218 L446 244 L473 244 L452 260 L460 286 L437 271 L414 286 L422 260 L401 244 L428 244 Z" stroke-width="5"/>
+  <!-- head, looking right toward the ball -->
+  <circle cx="437" cy="492" r="56"/>
+  <circle cx="458" cy="484" r="5" stroke-width="5"/>
+  <path d="M462 522 Q 478 530 492 522" stroke-width="5"/>
+  <!-- body, seated, robe with a wavy hem -->
+  <path d="M437 550 L437 700 M437 700 L382 880 M437 700 L506 872"/>
+  <path d="M392 610 Q 437 632 482 610 L 500 872 M 374 880 Q 437 852 500 872" stroke-width="6"/>
+  <path d="M356 892 Q 392 874 428 892 Q 464 874 512 892" stroke-width="6"/>
+  <!-- arms reaching to the ball, hands hovering -->
+  <path d="M446 596 Q 560 560 668 566"/>
+  <path d="M450 636 Q 566 640 664 622"/>
+  <path d="M668 566 l26 -8 M672 580 l26 2 M664 622 l28 -12 M668 636 l26 6" stroke-width="5"/>
+  <!-- the stool -->
+  <path d="M330 900 L540 900" stroke-width="8"/>
+  <path d="M362 900 L344 990 M508 900 L526 990" stroke-width="6"/>
+  <!-- ===== the drawer cabinet beside him, top drawer open, a paper sticking out ===== -->
+  <path d="M120 1010 L120 770 L300 770 L300 1010"/>
+  <path d="M120 850 L300 850 M120 930 L300 930" stroke-width="5"/>
+  <path d="M196 806 h14 M196 886 h14 M196 966 h14" stroke-width="9"/>
+  <path d="M96 770 L324 770 L306 726 L114 726 Z" stroke-width="6"/>
+  <path d="M168 726 L168 640 L258 640 L258 726" stroke-width="6"/>
+  <path d="M184 668 L242 668 M184 694 L228 694" stroke="#b45309" stroke-width="5"/>
+  <!-- ===== the round table ===== -->
+  <path d="M600 760 Q 900 700 1200 760 Q 900 806 600 760 Z"/>
+  <path d="M700 786 L676 1010 M1100 786 L1124 1010 M900 796 L900 1010" stroke-width="6"/>
+  <!-- prize letters on the table -->
+  <path d="M636 724 L724 724 L724 668 L636 668 Z" stroke-width="6"/>
+  <path d="M636 668 L680 700 L724 668" stroke-width="5"/>
+  <circle cx="680" cy="716" r="7" stroke="#b45309" stroke-width="5"/>
+  <path d="M1052 736 L1136 736 L1136 684 L1052 684 Z" stroke-width="6"/>
+  <path d="M1052 684 L1094 712 L1136 684" stroke-width="5"/>
+  <!-- the coiled rope on the table -->
+  <path d="M770 742 q 30 -22 60 0 q 30 22 60 0" stroke="#b45309" stroke-width="6"/>
+  <path d="M782 726 q 24 -16 48 0" stroke="#b45309" stroke-width="5"/>
+  <!-- ===== the crystal ball on its stand ===== -->
+  <path d="M838 726 L962 726 L946 686 L854 686 Z" stroke-width="6"/>
+  <circle cx="900" cy="540" r="168"/>
+  <path d="M792 428 Q 762 480 766 540" stroke-width="5"/>
+  <!-- inside the ball: the tiny open door, prize envelopes above, figures walking in -->
+  <path d="M862 668 L862 540 L938 540 L938 668" stroke-width="6"/>
+  <path d="M938 540 L972 566 L972 668" stroke-width="6"/>
+  <path d="M884 596 h8" stroke-width="8"/>
+  <path d="M838 500 L886 500 L886 470 L838 470 Z" stroke-width="5"/>
+  <path d="M838 470 L862 488 L886 470" stroke-width="4"/>
+  <path d="M922 478 L962 478 L962 452 L922 452 Z" stroke-width="5"/>
+  <path d="M922 452 L942 466 L962 452" stroke-width="4"/>
+  <circle cx="812" cy="606" r="11" stroke-width="5"/>
+  <path d="M812 618 L812 646 M812 646 L802 668 M812 646 L822 668 M812 628 L798 640" stroke-width="5"/>
+  <circle cx="988" cy="612" r="10" stroke-width="5"/>
+  <path d="M988 624 L988 648 M988 648 L979 668 M988 648 L997 668" stroke-width="5"/>
+  <!-- ===== the rope: off the table, across the floor, to the barred door ===== -->
+  <path d="M1200 752 Q 1330 800 1380 900 Q 1410 962 1470 990" stroke="#b45309" stroke-width="7"/>
+  <path d="M1214 736 Q 1340 782 1392 884" stroke="#b45309" stroke-width="4"/>
+  <!-- dotted path the walkers have taken -->
+  <path d="M1240 1010 Q 1360 960 1450 990" stroke-width="5" stroke-dasharray="2 30"/>
+  <!-- three small figures walking right, toward the door -->
+  <circle cx="1272" cy="908" r="19"/>
+  <path d="M1272 930 L1272 986 M1272 986 L1252 1030 M1272 986 L1296 1026"/>
+  <path d="M1272 950 L1246 928" stroke-width="6"/>
+  <path d="M1246 914 L1284 914 L1284 940 L1246 940 Z" stroke-width="5"/>
+  <circle cx="1368" cy="922" r="17"/>
+  <path d="M1368 942 L1368 990 M1368 990 L1350 1030 M1368 990 L1388 1028"/>
+  <path d="M1368 958 L1396 940" stroke-width="6"/>
+  <circle cx="1452" cy="912" r="18"/>
+  <path d="M1452 932 L1452 988 M1452 988 L1432 1030 M1452 988 L1474 1026"/>
+  <path d="M1452 952 L1428 968 M1452 952 L1478 940" stroke-width="6"/>
+  <!-- ===== the tall barred door ===== -->
+  <path d="M1560 1035 L1560 430 L1740 430 L1740 1035"/>
+  <path d="M1560 430 L1740 430 L1740 372 L1560 372 Z" stroke-width="6"/>
+  <path d="M1596 1035 L1596 470 M1650 1035 L1650 470 M1704 1035 L1704 470" stroke-width="6"/>
+  <path d="M1560 640 L1740 640 M1560 880 L1740 880" stroke-width="5"/>
+  <circle cx="1722" cy="760" r="9" stroke-width="5"/>
+  <!-- ground line -->
+  <path d="M70 1042 L1850 1042" stroke-width="5"/>
+  <path d="M240 1120 Q 290 1108 340 1120 M700 1146 Q 750 1134 800 1146 M1300 1128 Q 1350 1116 1400 1128" stroke="#b45309" stroke-width="5"/>
+</g>
+</svg>
