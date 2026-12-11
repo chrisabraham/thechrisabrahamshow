@@ -736,7 +736,7 @@ def page(path, title, desc, body, *, image=None, image_alt=None, keywords=None, 
             for k, (t, u) in enumerate(items))
         return '<nav class="site-nav" aria-label="%s">\n%s\n</nav>' % (label, links)
     head = [
-        '<!DOCTYPE html>', '<html lang="en">', '<head>', '<meta charset="utf-8">', GA4, ADSENSE,
+        '<!DOCTYPE html>', '<html lang="en">', '<head>', '<meta charset="utf-8">', GA4,
         '<meta name="viewport" content="width=device-width, initial-scale=1">',
         '<script>try{if(localStorage.getItem("tcas-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>',
         '<title>%s</title>' % e(title),
@@ -867,10 +867,13 @@ GA4 = """<script>
   })();
 </script>"""
 
-# AdSense (Chris's code, supplied Nov 28 2026): the loader script and the
-# account meta go in every page's head, beside the GA4 block above.
-ADSENSE = """<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7310228388890295" crossorigin="anonymous"></script>
-<meta name="google-adsense-account" content="ca-pub-7310228388890295">"""
+# AdSense is OFF, completely (Chris's ruling, Dec 11 2026: "turn it off.
+# Completely."). This supersedes the Nov 28 2026 ruling that put the loader
+# script and the account meta in every page's head. No page this build writes
+# carries the AdSense loader or the google-adsense-account meta, and ads.txt
+# no longer names an authorized seller. The constant stays, empty, so any
+# stale reference renders nothing.
+ADSENSE = ""
 
 # Chrome prefetches a same-site page when a reader hovers or starts to tap its link,
 # so the next page opens at once. Text, JSON, and XML files are left alone.
