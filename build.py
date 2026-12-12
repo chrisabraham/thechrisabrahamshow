@@ -1972,6 +1972,18 @@ def build(show, eps):
     body = '<h1 class="archive-title">Not found</h1>\n<div class="entry-body"><p>There is no page at this address. Try the <a href="/archives.html">list of every episode</a>, the <a href="/search.html">search</a>, or the <a href="/">latest episode</a>.</p></div>'
     write("404.html", page("404.html", "Page not found", "There is no page at this address.", body, robots="noindex"))
 
+    # human site map: every page, article, and episode on one page (2026-12-12)
+    sm = ['<h1 class="archive-title">Site map</h1>',
+          '<div class="entry-body"><p>Every page of this site on one page: the standing pages, the written articles, and the podcast episodes. Search engines read the same list in <a href="/sitemap.xml">sitemap.xml</a>, and AI tools in <a href="/llms.txt">llms.txt</a>.</p></div>',
+          '<h2>Pages</h2>', '<ul class="toc">']
+    sm += ['<li><a href="%s">%s</a></li>' % (u, t) for u, t in [("/", "Home: the latest episode"), ("/archives.html", "Archives: every episode"), ("/articles.html", "Articles"), ("/authors.html", "Authors"), ("/about.html", "About"), ("/colophon.html", "Colophon"), ("/privacy.html", "Privacy"), ("/glossary.html", "Glossary"), ("/show-index.html", "Index: people, places, and subjects"), ("/search.html", "Search")]]
+    sm += ['</ul>', '<h2>Articles</h2>', '<ul class="toc">']
+    sm += ['<li><a href="/%s">%s</a>, %s</li>' % (a["path"], e(a["title"]), nice(a["when"])) for a in arts]
+    sm += ['</ul>', '<h2>Episodes</h2>', '<ul class="toc">']
+    sm += ['<li><a href="/%s">%s</a>, %s</li>' % (ep["path"], e(ep["title"]), nice(when(ep))) for ep in reversed(eps)]
+    sm += ['</ul>']
+    write("sitemap.html", page("sitemap.html", "Site map: every page, article, and episode on this site", "The whole site on one page: the standing pages, every written article, and every podcast episode of The Chris Abraham Show, each with its date.", "\n".join(sm)))
+
     # sitemap and robots \u2014 each page also names its key image (the same image
     # its og:image carries: episode art, article art, or the show card), so
     # Google Images can index the art straight from the sitemap.
@@ -1993,6 +2005,7 @@ def build(show, eps):
         return SITE + card
     urls += [(SITE + "/articles.html", arts[0]["when"] if arts else None, CARD)] + [(SITE + "/" + a["path"], a["when"], art_card(a)) for a in arts]
     urls += [(SITE + "/authors.html", None, CARD)] + [(SITE + au["path"], None, CARD) for au in AUTHORS.values()]
+    urls += [(SITE + "/sitemap.html", None, CARD)]
     urls += [(SITE + "/" + SHOW_FEED, when(latest), None), (SITE + "/" + ARTICLES_FEED, arts[0]["when"] if arts else None, None)]
     def sm_url(u, d, img):
         s = "  <url><loc>%s</loc>%s" % (e(u), "<lastmod>%s</lastmod>" % d.date().isoformat() if d else "")
@@ -2004,7 +2017,7 @@ def build(show, eps):
     write("robots.txt", ROBOTS % SITE)
     lines = ["# %s" % NAME, "", "> %s" % show_desc, "",
              "Chris Abraham's podcast, %d episodes from %s to %s. Each episode page has the audio, show notes and, where Spotify has made one, a full transcript." % (total, nice(when(first)), nice(when(latest))),
-             "", "## Pages", "", "- [About](%s/about.html): where to listen and subscribe" % SITE, "- [Archives](%s/archives.html): every episode" % SITE, "- [Articles](%s/articles.html): written articles by the show's authors" % SITE, "- [Authors](%s/authors.html): everyone who writes here, with a page and an article list each" % SITE, "- [Articles feed](%s/articles.xml): the shadow edition — every article in one RSS feed, full text" % SITE, "- [Podcast feed](%s/podcast.xml): the show itself, mirrored from Spotify for Creators — the same episodes with the original audio, for any podcast app" % SITE, "- [Index](%s/show-index.html): people, places, and subjects, with the episodes where each appears" % SITE,
+             "", "## Pages", "", "- [About](%s/about.html): where to listen and subscribe" % SITE, "- [Archives](%s/archives.html): every episode" % SITE, "- [Articles](%s/articles.html): written articles by the show's authors" % SITE, "- [Authors](%s/authors.html): everyone who writes here, with a page and an article list each" % SITE, "- [Articles feed](%s/articles.xml): the shadow edition — every article in one RSS feed, full text" % SITE, "- [Podcast feed](%s/podcast.xml): the show itself, mirrored from Spotify for Creators — the same episodes with the original audio, for any podcast app" % SITE, "- [Index](%s/show-index.html): people, places, and subjects, with the episodes where each appears" % SITE, "- [Site map](%s/sitemap.html): every page, article, and episode on one page" % SITE,
              "- [Full show notes](%s/llms-full.txt): every episode's notes in one plain text file" % SITE, "", "## Episodes", ""]
     lines += ["- [%s](%s/%s): %s%s" % (ep["title"], SITE, ep["path"], nice(when(ep)), ", " + clock(seconds(ep["duration"])) if seconds(ep["duration"]) else "") for ep in reversed(eps)]
     if arts:
