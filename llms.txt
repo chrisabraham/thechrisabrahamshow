@@ -11,7 +11,7 @@ Chris Abraham's podcast, 459 episodes from June 12, 2019 to October 25, 2026. Ea
 - [Articles](https://thechrisabrahamshow.com/articles.html): written articles by the show's authors
 - [Authors](https://thechrisabrahamshow.com/authors.html): everyone who writes here, with a page and an article list each
 - [Articles feed](https://thechrisabrahamshow.com/articles.xml): the shadow edition — every article in one RSS feed, full text
-- [Podcast feed](https://thechrisabrahamshow.com/podcast.xml): the show itself, mirrored from Spotify for Creators — the same episodes with the original audio, for any podcast app
+- [Podcast feed](https://thechrisabrahamshow.com/podcast.xml): the show itself — every episode with the original audio, for any podcast app
 - [Index](https://thechrisabrahamshow.com/show-index.html): people, places, and subjects, with the episodes where each appears
 - [Site map](https://thechrisabrahamshow.com/sitemap.html): every page, article, and episode on one page
 - [Full show notes](https://thechrisabrahamshow.com/llms-full.txt): every episode's notes in one plain text file
