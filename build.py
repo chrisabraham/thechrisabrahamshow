@@ -1772,6 +1772,12 @@ def build(show, eps):
         small = os.path.splitext(img)[0] + "-600.jpg" if img else ""
         about = [{"@type": "Thing", "name": n.strip(), "sameAs": u.strip()} for n, u in (x.split("|") for x in a["about"].split(";;"))] if a.get("about") else []
         akey = author_key(a)
+        faq_nodes = []
+        if a.get("faq"):
+            faq_nodes = [{"@type": "FAQPage", "@id": url + "#faq", "url": url, "isPartOf": {"@id": url + "#article"},
+                          "mainEntity": [{"@type": "Question", "name": q.strip(),
+                                          "acceptedAnswer": {"@type": "Answer", "text": t.strip()}}
+                                         for q, _, t in (x.partition("|") for x in a["faq"].split(";;"))]}]
         ld = {"@context": "https://schema.org", "@graph": ([person] if akey == DEFAULT_AUTHOR else [person, author_entity(akey, person)]) + [{
             "@type": "BlogPosting", "@id": url + "#article", "url": url, "headline": a["title"], "description": a["description"],
             "datePublished": a["when"].isoformat(), "author": {"@id": author_entity(akey, person)["@id"]}, "publisher": {"@id": SITE + "/#author"},
@@ -1779,7 +1785,7 @@ def build(show, eps):
             {"@type": "BreadcrumbList", "itemListElement": [
                 {"@type": "ListItem", "position": 1, "name": NAME, "item": SITE + "/"},
                 {"@type": "ListItem", "position": 2, "name": "Articles", "item": SITE + "/articles.html"},
-                {"@type": "ListItem", "position": 3, "name": a["title"], "item": url}]}]}
+                {"@type": "ListItem", "position": 3, "name": a["title"], "item": url}]}] + faq_nodes}
         figure = ('<figure class="article-art"><img src="%s" srcset="%s 600w, %s 1200w" sizes="(min-width: 700px) 636px, calc(100vw - 32px)" alt="%s" width="%d" height="%d" fetchpriority="high">%s</figure>'
                   % ((img, small, img, e(a["image_alt"])) + _size(img) + ("<figcaption>%s</figcaption>" % e(a["image_credit"]) if a.get("image_credit") else "",))) if img else ""
         a_body = affiliate(a["body"])
