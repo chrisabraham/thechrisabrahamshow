@@ -103,7 +103,7 @@ LISTEN = [
 ]
 # Chris's profiles elsewhere (Person sameAs), as on hillmole.com.
 SAME_AS = ["https://chrisabraham.com/", "https://hillmole.com/",
-           "https://www.amazon.com/stores/Chris-Abraham/author/B0GD2HTQYC",
+           "https://www.amazon.com/stores/Chris-Abraham/author/B0GD2HTQYC?tag=gerris-20",
            "https://www.linkedin.com/in/chrisabraham", "https://x.com/chrisabraham",
            "https://chrisabraham.substack.com/", "https://www.reddit.com/user/chrisabraham", "https://mastodon.social/@chrisa",
            "https://github.com/chrisabraham", "https://www.youtube.com/chrisabraham"]
