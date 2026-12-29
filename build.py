@@ -102,11 +102,32 @@ LISTEN = [
     ("RSS", FEED),
 ]
 # Chris's profiles elsewhere (Person sameAs), as on hillmole.com.
-SAME_AS = ["https://chrisabraham.com/", "https://hillmole.com/",
+# One Person identity across the fleet (Kay, Dec 29, 2026, at Chris' ask: "Unify and fix everything").
+PERSON_ID = "https://christopherabraham.com/#person"
+SAME_AS = ["https://chrisabraham.com/",
+           "https://christopherabraham.com/",
+           "https://gerriscorp.com/",
+           "https://gerris.ai/",
+           "https://gerris.io/",
+           "https://gerrisgbp.com/",
+           "https://chrisabraham.net/",
+           "https://thechrisabrahamshow.com/",
+           "https://objectivedailynews.com/",
+           "https://www.linkedin.com/in/chrisabraham",
+           "https://x.com/chrisabraham",
+           "https://github.com/chrisabraham",
+           "https://www.upwork.com/freelancers/chrisjabraham",
+           "https://www.youtube.com/@ChrisAbrahamShow",
+           "https://www.youtube.com/chrisabraham",
+           "https://mastodon.social/@chrisa",
+           "https://www.reddit.com/user/chrisabraham/",
+           "https://muckrack.com/chrisabraham",
+           "https://www.huffpost.com/author/chris-abraham",
+           "https://biznology.com/author/chrisabraham/",
+           "https://rheingold.com/Associates/team_abraham.html",
            "https://www.amazon.com/stores/Chris-Abraham/author/B0GD2HTQYC?tag=gerris-20",
-           "https://www.linkedin.com/in/chrisabraham", "https://x.com/chrisabraham",
-           "https://chrisabraham.substack.com/", "https://www.reddit.com/user/chrisabraham", "https://mastodon.social/@chrisa",
-           "https://github.com/chrisabraham", "https://www.youtube.com/chrisabraham"]
+           "https://chrisabraham.substack.com/",
+           "https://hillmole.com/"]
 # Typos in the feed, fixed on this site only (the feed itself is untouched).
 FIXES = [
     # compound modifiers take hyphens (Chris, 2026-10-15: "proper grammar and spelling conventions")
@@ -1621,7 +1642,7 @@ def build(show, eps):
         '      <p><a href="/about.html">About the show</a><br><a href="/archives.html">Every episode</a><br><a href="/articles.html">Articles</a></p>',
         '      <p class="badge"><a href="%s"><img src="/assets/images/icon-180.png" alt="Listen to The Chris Abraham Show on Spotify" width="160" height="160" loading="lazy"></a></p>' % SPOTIFY_SHOW,
         "    </aside>"])
-    person = {"@type": "Person", "@id": SITE + "/#author", "name": AUTHOR, "url": HOME, "sameAs": SAME_AS,
+    person = {"@type": "Person", "@id": PERSON_ID, "name": AUTHOR, "alternateName": ['Christopher Abraham', 'Christopher James Abraham'], "url": "https://christopherabraham.com/", "sameAs": SAME_AS,
               "homeLocation": {"@type": "Place", "name": "South Arlington, Virginia"}}
     series_ref = {"@type": "PodcastSeries", "@id": SITE + "/#series", "name": NAME, "url": SITE + "/"}
 
@@ -1715,7 +1736,7 @@ def build(show, eps):
         keywords = ", ".join(x for x in (seo_text(ep["title"]), "Chris Abraham", "podcast", se, str(d.year)) if x)
         ld_ep = {"@type": "PodcastEpisode", "@id": url + "#episode", "url": url, "name": ep["title"],
                  "datePublished": d.isoformat(), "description": fit(plain(fixed(ep["description"])), 500) or desc, "isAccessibleForFree": True,
-                 "image": SITE + art(ep), "inLanguage": "en", "author": {"@id": SITE + "/#author"},
+                 "image": SITE + art(ep), "inLanguage": "en", "author": {"@id": PERSON_ID},
                  "partOfSeries": series_ref,
                  "associatedMedia": {"@type": "AudioObject", "contentUrl": ep["audio"],
                                      "encodingFormat": ep.get("audio_type") or "audio/mpeg"}}
@@ -1780,7 +1801,7 @@ def build(show, eps):
                                          for q, _, t in (x.partition("|") for x in a["faq"].split(";;"))]}]
         ld = {"@context": "https://schema.org", "@graph": ([person] if akey == DEFAULT_AUTHOR else [person, author_entity(akey, person)]) + [{
             "@type": "BlogPosting", "@id": url + "#article", "url": url, "headline": a["title"], "description": a["description"],
-            "datePublished": a["when"].isoformat(), "author": {"@id": author_entity(akey, person)["@id"]}, "publisher": {"@id": SITE + "/#author"},
+            "datePublished": a["when"].isoformat(), "author": {"@id": author_entity(akey, person)["@id"]}, "publisher": {"@id": PERSON_ID},
             "image": SITE + img if img else None, "inLanguage": "en", "isPartOf": {"@id": SITE + "/#website"}, "about": about},
             {"@type": "BreadcrumbList", "itemListElement": [
                 {"@type": "ListItem", "position": 1, "name": NAME, "item": SITE + "/"},
@@ -1968,9 +1989,9 @@ def build(show, eps):
         + (['<p class="latest">Latest article: <a href="/%s">%s</a>, %s</p>' % (arts[0]["path"], e(arts[0]["title"]), nice(arts[0]["when"]))] if arts else []))
     ld = {"@context": "https://schema.org", "@graph": [
         person,
-        {"@type": "WebSite", "@id": SITE + "/#website", "url": SITE + "/", "name": NAME, "inLanguage": "en", "publisher": {"@id": SITE + "/#author"}},
+        {"@type": "WebSite", "@id": SITE + "/#website", "url": SITE + "/", "name": NAME, "inLanguage": "en", "publisher": {"@id": PERSON_ID}},
         {"@type": "PodcastSeries", "@id": SITE + "/#series", "name": NAME, "url": SITE + "/", "description": show_desc,
-         "image": SITE + "/assets/images/show.jpg", "webFeed": FEED, "inLanguage": "en", "author": {"@id": SITE + "/#author"},
+         "image": SITE + "/assets/images/show.jpg", "webFeed": FEED, "inLanguage": "en", "author": {"@id": PERSON_ID},
          "sameAs": [u for n, u in LISTEN if n != "RSS"], "startDate": when(first).date().isoformat(),
          "numberOfEpisodes": total, "genre": "Comedy"}]}
     write("index.html", page("index.html", "%s: Chris Abraham's podcast since %d" % (NAME, FIRST_YEAR), home_desc, body, ld=ld, current="/",
@@ -2141,7 +2162,8 @@ def build(show, eps):
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n%s\n</urlset>\n' % "\n".join(
         sm_url(u, d, img) for u, d, img in urls))
     write("robots.txt", ROBOTS % SITE)
-    lines = ["# %s" % NAME, "", "> %s" % show_desc, "",
+    lines = ["# %s" % NAME, "", "> %s is the long-form podcast of Chris Abraham, an SEO and AI search consultant in South Arlington, Virginia, and the founder of Gerris (gerriscorp.com, gerris.ai, gerris.io). It has run since %s." % (NAME, nice(when(first))), "",
+             "The show's own description, in Chris' words: %s" % show_desc, "",
              "Chris Abraham's podcast, %d episodes from %s to %s. Each episode page has the audio, show notes and, where Spotify has made one, a full transcript." % (total, nice(when(first)), nice(when(latest))),
              "", "## Pages", "", "- [About](%s/about.html): where to listen and subscribe" % SITE, "- [Archives](%s/archives.html): every episode" % SITE, "- [Articles](%s/articles.html): written articles by the show's authors" % SITE, "- [Authors](%s/authors.html): everyone who writes here, with a page and an article list each" % SITE, "- [Articles feed](%s/articles.xml): the shadow edition — every article in one RSS feed, full text" % SITE, "- [Podcast feed](%s/podcast.xml): the show itself — every episode with the original audio, for any podcast app" % SITE, "- [Index](%s/show-index.html): people, places, and subjects, with the episodes where each appears" % SITE, "- [Site map](%s/sitemap.html): every page, article, and episode on one page" % SITE,
              "- [Full show notes](%s/llms-full.txt): every episode's notes in one plain text file" % SITE, "", "## Episodes", ""]
