@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1280" viewBox="0 0 1920 1280">
+<title>Count the Gates, Not the People, by Eunice</title>
+<desc>Black and amber ink doodle: a long line of travelers waits at one narrow checkpoint gate where a single officer with a wand stands between two stone pillars, a judge's gavel resting on the lintel; beyond the gate a three-step podium with one small figure on top, arms raised; a rowing shell passes along the bottom.</desc>
+<rect x="0" y="0" width="1920" height="1280" fill="#f8efdb"/>
+<ellipse cx="1120" cy="620" rx="400" ry="470" fill="#b45309" opacity="0.10"/>
+<ellipse cx="1540" cy="800" rx="300" ry="260" fill="#b45309" opacity="0.10"/>
+<g fill="none" stroke="#2b2118" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+  <!-- dotted route the line has walked -->
+  <path d="M96 700 Q 300 640 470 690 T 830 660" stroke-width="5" stroke-dasharray="2 30"/>
+  <!-- ===== the queue of travelers, feet on the ground line ===== -->
+  <!-- traveler 1: man with a rolling suitcase -->
+  <circle cx="168" cy="838" r="25"/>
+  <path d="M168 864 L168 948 M168 948 L146 1010 M168 948 L192 1010"/>
+  <path d="M168 884 L206 912"/>
+  <path d="M206 896 L206 918 M196 918 L252 918 L252 986 L196 986 Z" stroke-width="6"/>
+  <circle cx="208" cy="998" r="6" stroke-width="5"/><circle cx="240" cy="998" r="6" stroke-width="5"/>
+  <!-- traveler 2: woman in a headscarf, hands folded -->
+  <circle cx="322" cy="842" r="24"/>
+  <path d="M292 838 Q322 792 352 838 Q356 862 348 878 M296 878 Q322 892 348 878" stroke-width="6"/>
+  <path d="M322 884 L300 1010 L344 1010 Z"/>
+  <path d="M306 930 Q322 942 338 930" stroke-width="5"/>
+  <!-- traveler 3: tall man with a hat -->
+  <path d="M448 782 L516 782 M462 782 L462 752 L502 752 L502 782" stroke-width="6"/>
+  <circle cx="482" cy="812" r="23"/>
+  <path d="M482 836 L482 950 M482 950 L458 1010 M482 950 L506 1010"/>
+  <path d="M482 872 L446 908" stroke-width="6"/>
+  <!-- traveler 4: kid with a backpack -->
+  <circle cx="606" cy="884" r="20"/>
+  <path d="M606 906 L606 972 M606 972 L588 1012 M606 972 L624 1012"/>
+  <path d="M626 916 L652 916 L652 962 L626 962" stroke-width="6"/>
+  <path d="M606 926 L584 948" stroke-width="6"/>
+  <!-- traveler 5: woman with a bun and a shoulder bag -->
+  <circle cx="724" cy="846" r="23"/>
+  <circle cx="724" cy="816" r="9" stroke-width="6"/>
+  <path d="M724 870 L724 952 M724 952 L702 1010 M724 952 L746 1010"/>
+  <path d="M724 890 L762 924 M762 910 L790 910 L790 956 L762 956 Z" stroke-width="6"/>
+  <!-- traveler 6: man with a cap, arms crossed, last in line -->
+  <circle cx="852" cy="850" r="24"/>
+  <path d="M826 832 Q852 812 878 832 L886 832" stroke-width="6"/>
+  <path d="M852 876 L852 952 M852 952 L828 1010 M852 952 L876 1010"/>
+  <path d="M828 900 L876 922 M876 900 L828 922" stroke-width="6"/>
+  <!-- ===== the officer at the gate, wand raised toward the line ===== -->
+  <circle cx="952" cy="726" r="29"/>
+  <path d="M918 712 Q952 678 986 712 M912 714 L992 714" stroke-width="6"/>
+  <path d="M952 758 L952 906 M952 906 L924 1010 M952 906 L980 1010"/>
+  <path d="M952 792 L1042 742"/>
+  <path d="M1042 742 L1078 706" stroke="#b45309" stroke-width="8"/>
+  <path d="M952 806 L916 862" stroke-width="6"/>
+  <!-- ===== the gate: two stone pillars, a lintel, a turnstile ===== -->
+  <path d="M1086 1010 L1086 470 L1150 470 L1150 1010"/>
+  <path d="M1270 1010 L1270 470 L1334 470 L1334 1010"/>
+  <path d="M1098 560 L1138 560 M1098 700 L1138 700 M1098 850 L1138 850 M1282 620 L1322 620 M1282 780 L1322 780 M1282 920 L1322 920" stroke-width="5"/>
+  <path d="M1066 470 L1354 470 L1354 408 L1066 408 Z"/>
+  <!-- the gavel resting on the lintel -->
+  <path d="M1150 402 L1232 336" stroke-width="10"/>
+  <path d="M1212 306 L1252 348 M1204 322 L1244 364" stroke-width="17"/>
+  <path d="M1276 402 L1330 402" stroke="#b45309" stroke-width="8"/>
+  <!-- turnstile between the pillars -->
+  <path d="M1210 1010 L1210 742"/>
+  <path d="M1210 790 L1152 838 M1210 790 L1268 838 M1210 790 L1210 712" stroke-width="6"/>
+  <circle cx="1210" cy="790" r="10" stroke-width="5"/>
+  <!-- one traveler through, mid-stride toward the podium -->
+  <circle cx="1420" cy="856" r="22"/>
+  <path d="M1420 880 L1420 950 M1420 950 L1392 1004 M1420 950 L1452 992"/>
+  <path d="M1420 898 L1388 872 M1420 898 L1456 884" stroke-width="6"/>
+  <!-- ===== the podium ===== -->
+  <path d="M1470 1010 L1470 892 L1590 892 L1590 1010"/>
+  <path d="M1710 1010 L1710 800 L1830 800 L1830 1010"/>
+  <path d="M1590 1010 L1590 946 L1710 946 L1710 1010"/>
+  <!-- the one figure on top, arms raised -->
+  <circle cx="1770" cy="700" r="25"/>
+  <path d="M1770 728 L1770 800 M1770 800 L1750 800 M1770 800 L1790 800" />
+  <path d="M1770 744 L1722 696 M1770 744 L1818 696"/>
+  <path d="M1714 688 L1722 696 L1712 706 M1826 688 L1818 696 L1828 706" stroke="#b45309" stroke-width="6"/>
+  <!-- ground line -->
+  <path d="M70 1015 L1850 1015" stroke-width="5"/>
+  <!-- ===== the rowing shell passing along the bottom ===== -->
+  <path d="M150 1152 Q 640 1202 1240 1152" stroke-width="6"/>
+  <path d="M185 1172 Q 640 1216 1205 1172" stroke-width="4"/>
+  <g stroke-width="5">
+    <circle cx="420" cy="1118" r="15"/><path d="M420 1134 L420 1152 M428 1144 L492 1178"/>
+    <circle cx="590" cy="1126" r="15"/><path d="M590 1142 L590 1158 M598 1150 L662 1184"/>
+    <circle cx="760" cy="1130" r="15"/><path d="M760 1146 L760 1162 M768 1154 L832 1186"/>
+    <circle cx="930" cy="1126" r="15"/><path d="M930 1142 L930 1158 M938 1150 L1002 1180"/>
+  </g>
+  <path d="M250 1228 Q 300 1216 350 1228 M520 1240 Q 570 1228 620 1240 M820 1232 Q 870 1220 920 1232" stroke="#b45309" stroke-width="5"/>
+</g>
+</svg>

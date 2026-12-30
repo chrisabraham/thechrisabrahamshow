@@ -17,6 +17,7 @@ import hashlib
 import html
 import io
 import json
+import math
 import os
 import re
 import subprocess
@@ -26,6 +27,7 @@ import time
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
+from collections import Counter
 from html.parser import HTMLParser
 from zoneinfo import ZoneInfo
 
@@ -83,6 +85,7 @@ DATA = os.path.join(ROOT, "data")
 IMAGES = os.path.join(ROOT, "assets", "images")
 TRANSCRIPTS = os.path.join(DATA, "transcripts")
 NS = {"itunes": "http://www.itunes.com/dtds/podcast-1.0.dtd",
+      "content": "http://purl.org/rss/1.0/modules/content/",
       "podcast": "https://podcastindex.org/namespace/1.0"}
 UA = {"User-Agent": "thechrisabrahamshow.com site builder", "Cache-Control": "no-cache"}
 INDEXNOW_KEY = "3839412712300d0a246eead73969e20b"  # served at /<key>.txt; .github/indexnow.py submits with it
@@ -99,11 +102,32 @@ LISTEN = [
     ("RSS", FEED),
 ]
 # Chris's profiles elsewhere (Person sameAs), as on hillmole.com.
-SAME_AS = ["https://chrisabraham.com/", "https://hillmole.com/",
-           "https://www.amazon.com/stores/Chris-Abraham/author/B0GD2HTQYC",
-           "https://www.linkedin.com/in/chrisabraham", "https://x.com/chrisabraham",
-           "https://chrisabraham.substack.com/", "https://www.reddit.com/user/chrisabraham", "https://mastodon.social/@chrisa",
-           "https://github.com/chrisabraham", "https://www.youtube.com/chrisabraham"]
+# One Person identity across the fleet (Kay, Dec 29, 2026, at Chris' ask: "Unify and fix everything").
+PERSON_ID = "https://christopherabraham.com/#person"
+SAME_AS = ["https://chrisabraham.com/",
+           "https://christopherabraham.com/",
+           "https://gerriscorp.com/",
+           "https://gerris.ai/",
+           "https://gerris.io/",
+           "https://gerrisgbp.com/",
+           "https://chrisabraham.net/",
+           "https://thechrisabrahamshow.com/",
+           "https://objectivedailynews.com/",
+           "https://www.linkedin.com/in/chrisabraham",
+           "https://x.com/chrisabraham",
+           "https://github.com/chrisabraham",
+           "https://www.upwork.com/freelancers/chrisjabraham",
+           "https://www.youtube.com/@ChrisAbrahamShow",
+           "https://www.youtube.com/chrisabraham",
+           "https://mastodon.social/@chrisa",
+           "https://www.reddit.com/user/chrisabraham/",
+           "https://muckrack.com/chrisabraham",
+           "https://www.huffpost.com/author/chris-abraham",
+           "https://biznology.com/author/chrisabraham/",
+           "https://rheingold.com/Associates/team_abraham.html",
+           "https://www.amazon.com/stores/Chris-Abraham/author/B0GD2HTQYC?tag=gerris-20",
+           "https://chrisabraham.substack.com/",
+           "https://hillmole.com/"]
 # Typos in the feed, fixed on this site only (the feed itself is untouched).
 FIXES = [
     # compound modifiers take hyphens (Chris, 2026-10-15: "proper grammar and spelling conventions")
@@ -240,6 +264,19 @@ def get(url, timeout=60, tries=3):
             time.sleep(10 * (attempt + 1))
 
 
+def _fullest(item):
+    """An episode's notes, fullest faithful version the feed carries:
+    content:encoded when it runs longer than description, else
+    description, else the itunes summary. The author's own text,
+    copied verbatim; nothing is written or padded here."""
+    it = "{%s}" % NS["itunes"]
+    desc = (item.findtext("description") or "").strip()
+    full = (item.findtext("{%s}encoded" % NS["content"]) or "").strip()
+    if len(full) > len(desc):
+        return full
+    return desc or (item.findtext(it + "summary") or "").strip()
+
+
 def parse_feed(xml_bytes):
     ch = ET.fromstring(xml_bytes).find("channel")
     it = "{%s}" % NS["itunes"]
@@ -274,7 +311,7 @@ def parse_feed(xml_bytes):
             "season": item.findtext(it + "season", "").strip(),
             "episode": item.findtext(it + "episode", "").strip(),
             "duration": item.findtext(it + "duration", "").strip(),
-            "description": (item.findtext("description") or item.findtext(it + "summary") or "").strip(),
+            "description": _fullest(item),
             "image": img.get("href") if img is not None else "",
             "audio": enc.get("url") if enc is not None else "",
             "audio_length": enc.get("length", "") if enc is not None else "",
@@ -800,7 +837,7 @@ def page(path, title, desc, body, *, image=None, image_alt=None, keywords=None, 
         "  </header>", "  " + nav("Site"), '  <div class="columns">', '    <main class="content" id="content">',
         body, "    </main>", SIDEBAR, "  </div>", '  <footer class="site-footer">', "    " + nav("Footer"),
         '    <p>%s © %s–%s <a href="/about.html" rel="author">%s</a>.</p>' % (NAME, FIRST_YEAR, LAST_YEAR, AUTHOR),
-        '    <p>Mirrored from Spotify for Creators. Static on GitHub&nbsp;Pages. <a href="/privacy.html">Privacy</a>.</p>',
+        '    <p>The Chris Abraham Show: every episode and article, from the show\'s own archive. Static on GitHub&nbsp;Pages. <a href="/privacy.html">Privacy</a>.</p>',
         '    <p>Everything here, episodes and cover art included, is <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: share it, clip it, remix it, credit The&nbsp;Chris&nbsp;Abraham&nbsp;Show and link&nbsp;back.</p>',
         "  </footer>", "</div>", THEME_SCRIPT, "</body>", "</html>", ""])
 
@@ -864,6 +901,14 @@ GA4 = """<script>
     addEventListener('load', function () { setTimeout(load, 4000); });
   })();
 </script>"""
+
+# AdSense is OFF, completely (Chris's ruling, Dec 11 2026: "turn it off.
+# Completely."). This supersedes the Nov 28 2026 ruling that put the loader
+# script and the account meta in every page's head. No page this build writes
+# carries the AdSense loader or the google-adsense-account meta, and ads.txt
+# no longer names an authorized seller. The constant stays, empty, so any
+# stale reference renders nothing.
+ADSENSE = ""
 
 # Chrome prefetches a same-site page when a reader hovers or starts to tap its link,
 # so the next page opens at once. Text, JSON, and XML files are left alone.
@@ -1059,7 +1104,7 @@ SHOW_STUB = """<!DOCTYPE html>
 <main>
 <h1>The Chris Abraham Show — podcast feed</h1>
 <h2>Where the feed lives</h2>
-<p>This address is the door, not the room. The show's feed lives at <a href="%s/podcast.xml">%s/podcast.xml</a>: the same episodes, with the original audio, mirrored from Spotify for Creators. Your podcast app wants that address; your browser is being taken there now.</p>
+<p>This address is the door, not the room. The show's feed lives at <a href="%s/podcast.xml">%s/podcast.xml</a>: the same episodes, with the original audio, from the show's own feed. Your podcast app wants that address; your browser is being taken there now.</p>
 <p>Or start at <a href="%s/">the show's home</a>.</p>
 </main>
 </body>
@@ -1077,6 +1122,17 @@ AUDIO_MANIFEST = os.path.join(DATA, "audio.json")
 # sources stay keyed to their MP3s in data/audio/<slug>.txt.
 ARTICLE_VOICE = "avocado_v2:qvd_02406"
 TTS_BIN = os.environ.get("TCAS_TTS", "/opt/hatch/bin/tts")
+# Article narration is OFF, permanently (Chris' order, Dec 10 2026: every
+# per-article narration MP3 was scrubbed from the site; the articles stand
+# on their text alone). This gate covers ARTICLE narration only — the
+# podcast itself is untouched: it is hosted on Anchor/Spotify, and this
+# site's podcast.xml mirror and episode pages are preserved. With
+# ARTICLE_AUDIO False, ensure_article_audio is a no-op, no narration MP3
+# is ever rendered, and — because article players and article-feed
+# enclosures key off the MP3 files' existence — no article page or
+# article feed carries narration audio. Do not re-enable without Chris'
+# direct order.
+ARTICLE_AUDIO = False
 
 
 def cdata(s):
@@ -1113,6 +1169,8 @@ def ensure_article_audio(arts):
     re-rendering in another voice. Article audio only ever touches article
     pages and the articles feed; episode pages play the Anchor enclosure
     and nothing else."""
+    if not ARTICLE_AUDIO:
+        return {}
     manifest = {}
     if os.path.exists(AUDIO_MANIFEST):
         manifest = json.load(open(AUDIO_MANIFEST))
@@ -1171,6 +1229,256 @@ def article_body(a):
     return body
 
 
+# ---------------------------------------------------------------- suggested next
+
+# "Suggested next" (Chris' ruling, Nov 22 2026): every article page ends with
+# five related articles to read or listen to next, so the catalogue stitches
+# itself together with title links and no page is a dead end. Relatedness is
+# deterministic: TF-IDF cosine over each article's keywords (the phrases and
+# their words), title, description, and body text, with hand-tuned sibling
+# pairs for the known families and an evergreen fill, rotated per article,
+# so no page ever ends short. Only articles in data/articles/ take part,
+# which is to say only published ones: a held piece has no source here, so
+# it can neither carry nor receive a link until it ships.
+SUGGESTED_COUNT = 5
+SUGGESTED_FLOOR = 0.03
+SUGGESTED_SIBLING_BOOST = 0.30
+SUGGESTED_SIBLINGS = [
+    ("dont-stoke-envy", "done-with-private-eyes"),
+    ("measles-crossed-three-borders", "not-the-governments-job"),
+    ("measles-crossed-three-borders", "the-asymmetry-of-grace"),
+    ("nobody-pays-a-proportion", "profit-is-not-a-sin"),
+    ("nobody-pays-a-proportion", "the-vital-few-and-the-useful-many"),
+    ("neither-ant-nor-grasshopper", "history-goes-to-the-cowards"),
+    ("neither-ant-nor-grasshopper", "the-isolationist-populist-gets-my-vote"),
+    ("rights-are-not-allowances", "wards-and-citizens"),
+    ("rights-are-not-allowances", "zookeeper-logic"),
+    ("wards-and-citizens", "zookeeper-logic"),
+    ("the-abduction", "the-dive-buddy"),
+    ("the-abduction", "a-different-1969"),
+    ("the-dive-buddy", "a-different-1969"),
+    ("everybody-has-become-a-signifying-monkey", "price-of-the-display"),
+    ("i-want-to-be-jane-goodall", "everybody-has-become-a-signifying-monkey"),
+    ("two-goldfish-one-notebook", "my-mojo-left-with-my-picnic-basket"),
+    ("two-goldfish-one-notebook", "things-i-might-be-making-up"),
+    ("the-gospel-according-to-chris-abraham", "an-old-grandpas-gospel-of-reporting"),
+    ("the-gospel-according-to-chris-abraham", "advocacy-is-not-reportership"),
+    ("an-old-grandpas-gospel-of-reporting", "advocacy-is-not-reportership"),
+    ("musk-didnt-invent-it-thats-the-point", "the-industrialist-from-inside-the-machine"),
+    ("musk-didnt-invent-it-thats-the-point", "profit-is-not-a-sin"),
+    ("the-truck-stops-itself", "the-professional-coward"),
+    ("you-have-to-want-the-ground", "you-dont-have-to-be-homeless-in-dc"),
+    ("the-veto", "yes-in-your-backyard"),
+]
+SUGGESTED_EVERGREEN = [
+    "neither-ant-nor-grasshopper", "i-want-to-be-jane-goodall",
+    "rights-are-not-allowances", "nobody-pays-a-proportion",
+    "two-goldfish-one-notebook", "the-gospel-according-to-chris-abraham",
+    "you-have-to-want-the-ground", "the-veto", "history-goes-to-the-cowards",
+    "george-hafner-wrote-it-down", "measles-crossed-three-borders",
+    "security-theater",
+]
+_SUGGESTED_STOP = frozenset(
+    "the a an and or of to in on for with is are was were be been it its this "
+    "that these those as at by from not no if but so than then too very can "
+    "could should would do does did have has had he she they we you his her "
+    "their our your my me him them us who whom what when where which while "
+    "into over under about between through after before out up down off again "
+    "once only also just like more most other some any all each every own "
+    "same".split())
+
+
+def _suggested_words(s):
+    return [w for w in re.findall(r"[a-z0-9][a-z0-9'\-]*", (s or "").lower())
+            if len(w) >= 3 and w not in _SUGGESTED_STOP]
+
+
+def suggested_next(arts):
+    """{slug: [article, ...]}: each article's Suggested next picks, best
+    first. A pure function of the loaded articles, so the daily build and a
+    local build lay the same stitches."""
+    n = len(arts)
+    fields, df = [], Counter()
+    for a in arts:
+        phrases = [p.strip().lower() for p in (a.get("keywords") or "").split(",") if p.strip()]
+        words = set()
+        for p in phrases:
+            words.update(_suggested_words(p))
+        title = set(_suggested_words(a["title"]))
+        desc = set(_suggested_words(a.get("description")))
+        body = Counter(_suggested_words(article_text(a)))
+        fields.append((phrases, words, title, desc, body))
+        for t in set(phrases) | words | title | desc | set(body):
+            df[t] += 1
+
+    def idf(t):
+        return math.log((n + 1) / (df[t] + 1)) + 1.0
+
+    vecs = []
+    for phrases, words, title, desc, body in fields:
+        v = {}
+        for p in phrases:
+            v["k:" + p] = v.get("k:" + p, 0.0) + 4.0 * idf(p)
+        for w in words:
+            v["w:" + w] = v.get("w:" + w, 0.0) + 1.5 * idf(w)
+        for w in title:
+            v["w:" + w] = v.get("w:" + w, 0.0) + 2.0 * idf(w)
+        for w in desc:
+            v["w:" + w] = v.get("w:" + w, 0.0) + 1.0 * idf(w)
+        for w, c in body.items():
+            v["w:" + w] = v.get("w:" + w, 0.0) + 0.25 * math.sqrt(c) * idf(w)
+        vecs.append((v, math.sqrt(sum(x * x for x in v.values()))))
+
+    siblings = {}
+    for x, y in SUGGESTED_SIBLINGS:
+        siblings.setdefault(x, set()).add(y)
+        siblings.setdefault(y, set()).add(x)
+    by_slug = {article_slug(a): a for a in arts}
+    out = {}
+    for i, a in enumerate(arts):
+        slug = article_slug(a)
+        vi, ni = vecs[i]
+        scored = []
+        for j, b in enumerate(arts):
+            if j == i:
+                continue
+            vj, nj = vecs[j]
+            small, big = (vi, vj) if len(vi) <= len(vj) else (vj, vi)
+            s = sum(x * big.get(k, 0.0) for k, x in small.items()) / (ni * nj) if ni and nj else 0.0
+            if article_slug(b) in siblings.get(slug, ()):
+                s += SUGGESTED_SIBLING_BOOST
+            scored.append((s, article_slug(b)))
+        scored.sort(key=lambda t: (-t[0], t[1]))
+        picks = [bslug for s, bslug in scored if s > SUGGESTED_FLOOR][:SUGGESTED_COUNT]
+        if len(picks) < SUGGESTED_COUNT:
+            k = i % len(SUGGESTED_EVERGREEN)
+            for eslug in SUGGESTED_EVERGREEN[k:] + SUGGESTED_EVERGREEN[:k]:
+                if len(picks) >= SUGGESTED_COUNT:
+                    break
+                if eslug != slug and eslug in by_slug and eslug not in picks:
+                    picks.append(eslug)
+        out[slug] = [by_slug[p] for p in picks]
+    return out
+
+
+def suggested_block(picks):
+    """The block itself: a nav after the article and before the page's
+    closing furniture, headed with Chris' own words for it."""
+    if not picks:
+        return ""
+    items = "\n".join('    <li><a href="/%s">%s</a></li>' % (b["path"], e(b["title"])) for b in picks)
+    return "\n".join(['<nav class="suggested-next" aria-label="Suggested next">',
+                      '  <h2>Suggested next</h2>',
+                      '  <ul class="articles">',
+                      items,
+                      '  </ul>',
+                      '</nav>'])
+
+
+# ---------------------------------------------------------------- episode kin
+
+# "If you like this" (Chris' ruling, Dec 12 2026): every episode page ends
+# with genuinely related listening and reading, so no episode page is a
+# dead end. Relatedness is the same TF-IDF cosine family as Suggested
+# next, run over a combined corpus: episodes scored on title and show
+# notes, articles on keywords, title, description, and body. A pick needs
+# a positive score, which is to say at least one real shared term after
+# IDF weighting; there is no rotation and no evergreen fill, and every
+# pick is a page this same build writes.
+EPISODE_KIN_EPISODES = 3
+EPISODE_KIN_ARTICLES = 2
+
+
+def episode_kin(eps, arts):
+    """{guid: ([episode, ...], [article, ...])}: each episode's kin,
+    best first. A pure function of the loaded records, so the daily
+    build and a local build lay the same stitches."""
+    docs = []  # (kind, key, {term: weight})
+    for ep in eps:
+        vec = {}
+        for w, c in Counter(_suggested_words(ep["title"])).items():
+            vec["w:" + w] = 2.0 * c
+        for w, c in Counter(_suggested_words(plain(fixed(ep["description"])))).items():
+            vec["w:" + w] = vec.get("w:" + w, 0.0) + 0.5 * math.sqrt(c)
+        docs.append(("ep", ep["guid"], vec))
+    for a in arts:
+        phrases = [p.strip().lower() for p in (a.get("keywords") or "").split(",") if p.strip()]
+        vec = {}
+        for p in phrases:
+            vec["k:" + p] = vec.get("k:" + p, 0.0) + 4.0
+        for w in set(_suggested_words(a["title"])):
+            vec["w:" + w] = vec.get("w:" + w, 0.0) + 2.0
+        for w in set(_suggested_words(a.get("description"))):
+            vec["w:" + w] = vec.get("w:" + w, 0.0) + 1.0
+        for w, c in Counter(_suggested_words(article_text(a))).items():
+            vec["w:" + w] = vec.get("w:" + w, 0.0) + 0.25 * math.sqrt(c)
+        docs.append(("art", article_slug(a), vec))
+    df = Counter()
+    for _, _, vec in docs:
+        for t in vec:
+            df[t] += 1
+    n = len(docs)
+
+    def idf(t):
+        return math.log((n + 1) / (df[t] + 1)) + 1.0
+
+    vecs = []
+    for kind, key, vec in docs:
+        v = {t: w * idf(t) for t, w in vec.items()}
+        vecs.append((kind, key, v, math.sqrt(sum(x * x for x in v.values()))))
+    ep_by_guid = {ep["guid"]: ep for ep in eps}
+    art_by_slug = {article_slug(a): a for a in arts}
+
+    def cosine(x, y):
+        vx, nx = x[2], x[3]
+        vy, ny = y[2], y[3]
+        if not nx or not ny:
+            return 0.0
+        small, big = (vx, vy) if len(vx) <= len(vy) else (vy, vx)
+        return sum(w * big.get(t, 0.0) for t, w in small.items()) / (nx * ny)
+
+    out = {}
+    for i, doc in enumerate(vecs):
+        if doc[0] != "ep":
+            continue
+        ep_scores, art_scores = [], []
+        for j, other in enumerate(vecs):
+            if j == i:
+                continue
+            s = cosine(doc, other)
+            if s <= 0.0:
+                continue
+            (ep_scores if other[0] == "ep" else art_scores).append((s, other[1]))
+        ep_scores.sort(key=lambda t: (-t[0], t[1]))
+        art_scores.sort(key=lambda t: (-t[0], t[1]))
+        out[doc[1]] = ([ep_by_guid[g] for _, g in ep_scores[:EPISODE_KIN_EPISODES]],
+                       [art_by_slug[s] for _, s in art_scores[:EPISODE_KIN_ARTICLES]])
+    return out
+
+
+def episode_kin_block(kin_eps, kin_arts):
+    """The block itself: a nav at the foot of the episode page, after the
+    notes and any transcript. Apparatus only; it never touches the
+    episode's own description text."""
+    if not kin_eps and not kin_arts:
+        return ""
+    parts = ['<nav class="suggested-next episode-kin" aria-label="If you like this">',
+             '  <h2>If you like this</h2>']
+    if kin_eps:
+        parts.append('  <p>Listen to this next:</p>')
+        parts.append('  <ul class="episodes">')
+        parts += ['    <li><a href="/%s">%s</a></li>' % (b["path"], e(b["title"])) for b in kin_eps]
+        parts.append('  </ul>')
+    if kin_arts:
+        parts.append('  <p>Read this next:</p>')
+        parts.append('  <ul class="articles">')
+        parts += ['    <li><a href="/%s">%s</a></li>' % (b["path"], e(b["title"])) for b in kin_arts]
+        parts.append('  </ul>')
+    parts.append('</nav>')
+    return "\n".join(parts)
+
+
+
 def articles_feed(show, arts, manifest, self_name=ARTICLES_FEED):
     """articles.xml: the shadow edition (Chris' word). The podcast itself
     lives with the providers and its feed stays pure episodes; this local
@@ -1205,9 +1513,9 @@ def articles_feed(show, arts, manifest, self_name=ARTICLES_FEED):
     newest = arts[0]["when"] if arts else datetime.datetime.now(TZ)
     art = SITE + "/assets/images/show.jpg"
     channel = [
-        "<title>%s</title>" % cdata(NAME + " — Articles (Audio)"),
+        "<title>%s</title>" % cdata(NAME + " — Articles"),
         "<link>%s/articles.html</link>" % SITE,
-        "<description>%s</description>" % cdata("The shadow edition of The Chris Abraham Show: the written articles, served locally; the podcast itself lives with the providers. Every article from thechrisabrahamshow.com is here in full text, and the newest ones are read aloud. Subscribing at Spotify, Apple, or any podcast provider gets you the actual show; this feed is the site's own shadow, carrying the writing."),
+        "<description>%s</description>" % cdata("The shadow edition of The Chris Abraham Show: the written articles, served locally; the podcast itself lives with the providers. Every article from thechrisabrahamshow.com is here in full text. Subscribing at Spotify, Apple, or any podcast provider gets you the actual show; this feed is the site's own shadow, carrying the writing."),
         "<language>%s</language>" % e(show.get("language") or "en"),
         "<copyright>%s</copyright>" % e(show.get("copyright") or AUTHOR),
         "<lastBuildDate>%s</lastBuildDate>" % rfc822(newest),
@@ -1216,7 +1524,7 @@ def articles_feed(show, arts, manifest, self_name=ARTICLES_FEED):
         "<itunes:owner><itunes:name>%s</itunes:name><itunes:email>%s</itunes:email></itunes:owner>" % (e(show.get("owner_name") or AUTHOR), e(show.get("owner_email") or "cja@well.com")),
         "<itunes:explicit>%s</itunes:explicit>" % e(show.get("explicit") or "false"),
         '<itunes:image href="%s"/>' % art,
-        "<image><url>%s</url><title>%s</title><link>%s/articles.html</link></image>" % (art, e(NAME + " — Articles (Audio)"), SITE),
+        "<image><url>%s</url><title>%s</title><link>%s/articles.html</link></image>" % (art, e(NAME + " — Articles"), SITE),
         "<podcast:medium>blog</podcast:medium>",
         "<podcast:guid>%s</podcast:guid>" % FEED_GUID,
     ]
@@ -1253,8 +1561,8 @@ def articles_atom(show, arts, manifest):
     newest = arts[0]["when"] if arts else datetime.datetime.now(TZ)
     head = ['<?xml version="1.0" encoding="UTF-8"?>',
             '<feed xmlns="http://www.w3.org/2005/Atom">',
-            "<title>%s</title>" % e(NAME + " — Articles (Audio)"),
-            "<subtitle>%s</subtitle>" % e("The shadow edition of The Chris Abraham Show: the written articles, served locally; the podcast itself lives with the providers. Every article in full text, and the newest ones read aloud."),
+            "<title>%s</title>" % e(NAME + " — Articles"),
+            "<subtitle>%s</subtitle>" % e("The shadow edition of The Chris Abraham Show: the written articles, served locally; the podcast itself lives with the providers. Every article in full text."),
             '<link rel="self" type="application/atom+xml" href="%s/atom.xml"/>' % SITE,
             '<link rel="alternate" type="text/html" href="%s/articles.html"/>' % SITE,
             "<id>%s/atom.xml</id>" % SITE,
@@ -1334,7 +1642,7 @@ def build(show, eps):
         '      <p><a href="/about.html">About the show</a><br><a href="/archives.html">Every episode</a><br><a href="/articles.html">Articles</a></p>',
         '      <p class="badge"><a href="%s"><img src="/assets/images/icon-180.png" alt="Listen to The Chris Abraham Show on Spotify" width="160" height="160" loading="lazy"></a></p>' % SPOTIFY_SHOW,
         "    </aside>"])
-    person = {"@type": "Person", "@id": SITE + "/#author", "name": AUTHOR, "url": HOME, "sameAs": SAME_AS,
+    person = {"@type": "Person", "@id": PERSON_ID, "name": AUTHOR, "alternateName": ['Christopher Abraham', 'Christopher James Abraham'], "url": "https://christopherabraham.com/", "sameAs": SAME_AS,
               "homeLocation": {"@type": "Place", "name": "South Arlington, Virginia"}}
     series_ref = {"@type": "PodcastSeries", "@id": SITE + "/#series", "name": NAME, "url": SITE + "/"}
 
@@ -1405,6 +1713,7 @@ def build(show, eps):
             "</article>"])
 
     # episode pages
+    kin = episode_kin(eps, load_articles())
     cards = set()
     for i, ep in enumerate(eps):
         n = i + 1
@@ -1427,7 +1736,7 @@ def build(show, eps):
         keywords = ", ".join(x for x in (seo_text(ep["title"]), "Chris Abraham", "podcast", se, str(d.year)) if x)
         ld_ep = {"@type": "PodcastEpisode", "@id": url + "#episode", "url": url, "name": ep["title"],
                  "datePublished": d.isoformat(), "description": fit(plain(fixed(ep["description"])), 500) or desc, "isAccessibleForFree": True,
-                 "image": SITE + art(ep), "inLanguage": "en", "author": {"@id": SITE + "/#author"},
+                 "image": SITE + art(ep), "inLanguage": "en", "author": {"@id": PERSON_ID},
                  "partOfSeries": series_ref,
                  "associatedMedia": {"@type": "AudioObject", "contentUrl": ep["audio"],
                                      "encodingFormat": ep.get("audio_type") or "audio/mpeg"}}
@@ -1458,7 +1767,8 @@ def build(show, eps):
             {"@type": "ListItem", "position": 1, "name": NAME, "item": SITE + "/"},
             {"@type": "ListItem", "position": 2, "name": "Archives", "item": SITE + "/archives.html"},
             {"@type": "ListItem", "position": 3, "name": ep["title"], "item": url}]}]}
-        body = "\n".join([nav(i), block, transcript, nav(i)])
+        kep, kart = kin.get(ep["guid"], ([], []))
+        body = "\n".join(x for x in [nav(i), block, transcript, episode_kin_block(kep, kart), nav(i)] if x)
         shown = ep["title"] if len(ep["title"]) <= 90 else title  # the SEO title when the full one won't fit
         card = "/assets/images/" + episode_card(ep.get("art") or "show.jpg", shown)
         cards.add(card.rsplit("/", 1)[1])
@@ -1476,20 +1786,27 @@ def build(show, eps):
     arts = load_articles()
     ensure_article_cards(arts)
     audio_manifest = ensure_article_audio(arts)
+    suggested = suggested_next(arts)
     for a in arts:
         url = SITE + "/" + a["path"]
         img = a.get("image")
         small = os.path.splitext(img)[0] + "-600.jpg" if img else ""
         about = [{"@type": "Thing", "name": n.strip(), "sameAs": u.strip()} for n, u in (x.split("|") for x in a["about"].split(";;"))] if a.get("about") else []
         akey = author_key(a)
+        faq_nodes = []
+        if a.get("faq"):
+            faq_nodes = [{"@type": "FAQPage", "@id": url + "#faq", "url": url, "isPartOf": {"@id": url + "#article"},
+                          "mainEntity": [{"@type": "Question", "name": q.strip(),
+                                          "acceptedAnswer": {"@type": "Answer", "text": t.strip()}}
+                                         for q, _, t in (x.partition("|") for x in a["faq"].split(";;"))]}]
         ld = {"@context": "https://schema.org", "@graph": ([person] if akey == DEFAULT_AUTHOR else [person, author_entity(akey, person)]) + [{
             "@type": "BlogPosting", "@id": url + "#article", "url": url, "headline": a["title"], "description": a["description"],
-            "datePublished": a["when"].isoformat(), "author": {"@id": author_entity(akey, person)["@id"]}, "publisher": {"@id": SITE + "/#author"},
+            "datePublished": a["when"].isoformat(), "author": {"@id": author_entity(akey, person)["@id"]}, "publisher": {"@id": PERSON_ID},
             "image": SITE + img if img else None, "inLanguage": "en", "isPartOf": {"@id": SITE + "/#website"}, "about": about},
             {"@type": "BreadcrumbList", "itemListElement": [
                 {"@type": "ListItem", "position": 1, "name": NAME, "item": SITE + "/"},
                 {"@type": "ListItem", "position": 2, "name": "Articles", "item": SITE + "/articles.html"},
-                {"@type": "ListItem", "position": 3, "name": a["title"], "item": url}]}]}
+                {"@type": "ListItem", "position": 3, "name": a["title"], "item": url}]}] + faq_nodes}
         figure = ('<figure class="article-art"><img src="%s" srcset="%s 600w, %s 1200w" sizes="(min-width: 700px) 636px, calc(100vw - 32px)" alt="%s" width="%d" height="%d" fetchpriority="high">%s</figure>'
                   % ((img, small, img, e(a["image_alt"])) + _size(img) + ("<figcaption>%s</figcaption>" % e(a["image_credit"]) if a.get("image_credit") else "",))) if img else ""
         a_body = affiliate(a["body"])
@@ -1500,6 +1817,7 @@ def build(show, eps):
         body = "\n".join(['<article class="entry">', '  <h1>%s</h1>' % e(a["title"]),
                           '  <p class="meta">An article by <a href="%s" rel="author">%s</a>, %s</p>' % (AUTHORS[akey]["path"], e(AUTHORS[akey]["name"]), nice(a["when"])),
                           '  <div class="entry-body">', figure, player, share_line(url, a["title"]), a_body, share_line(url, a["title"]), "  </div>", "</article>",
+                          suggested_block(suggested[slug]),
                           '<p class="intro">More writing in the <a href="/articles.html">articles</a>, and every episode of the show in the <a href="/archives.html">archives</a>.</p>'])
         card = a.get("card")
         if not card and img:
@@ -1671,9 +1989,9 @@ def build(show, eps):
         + (['<p class="latest">Latest article: <a href="/%s">%s</a>, %s</p>' % (arts[0]["path"], e(arts[0]["title"]), nice(arts[0]["when"]))] if arts else []))
     ld = {"@context": "https://schema.org", "@graph": [
         person,
-        {"@type": "WebSite", "@id": SITE + "/#website", "url": SITE + "/", "name": NAME, "inLanguage": "en", "publisher": {"@id": SITE + "/#author"}},
+        {"@type": "WebSite", "@id": SITE + "/#website", "url": SITE + "/", "name": NAME, "inLanguage": "en", "publisher": {"@id": PERSON_ID}},
         {"@type": "PodcastSeries", "@id": SITE + "/#series", "name": NAME, "url": SITE + "/", "description": show_desc,
-         "image": SITE + "/assets/images/show.jpg", "webFeed": FEED, "inLanguage": "en", "author": {"@id": SITE + "/#author"},
+         "image": SITE + "/assets/images/show.jpg", "webFeed": FEED, "inLanguage": "en", "author": {"@id": PERSON_ID},
          "sameAs": [u for n, u in LISTEN if n != "RSS"], "startDate": when(first).date().isoformat(),
          "numberOfEpisodes": total, "genre": "Comedy"}]}
     write("index.html", page("index.html", "%s: Chris Abraham's podcast since %d" % (NAME, FIRST_YEAR), home_desc, body, ld=ld, current="/",
@@ -1748,7 +2066,7 @@ def build(show, eps):
         "<p>The intro and outro music was made by <a href=\"https://www.fiverr.com/blarock/create-a-professional-podcast-intro-and-outro\">blarock on Fiverr</a>. The cover art, which is also this site's banner and icon, was designed by <a href=\"https://www.fiverr.com/brandzin/design-a-professional-podcast-cover-art\">brandzin on Fiverr</a>. Thank you both.</p>",
         "<p>Every episode also gets its own cover. The early ChrisCast covers were made by hand; these days Chris makes a custom cover for each episode with ChatGPT.</p>",
         "<h2>This Website</h2>",
-        '<p>This site is a static mirror of the show\'s <a href="%s">podcast feed</a>. A small Python script reads the feed, keeps a copy of each episode\'s artwork and transcript, and writes one plain HTML page per episode. A GitHub Action runs it every day, so new episodes and late transcripts appear on their own. It is published by <a href="https://pages.github.com/">GitHub Pages</a>; the source is at <a href="https://github.com/chrisabraham/thechrisabrahamshow">github.com/chrisabraham/thechrisabrahamshow</a>.</p>' % FEED,
+        '<p>This site is the show\'s home on the open web, built from its <a href="%s">podcast feed</a>. A small Python script reads the feed, keeps a copy of each episode\'s artwork and transcript, and writes one plain HTML page per episode. A GitHub Action runs it every day, so new episodes and late transcripts appear on their own. It is published by <a href="https://pages.github.com/">GitHub Pages</a>; the source is at <a href="https://github.com/chrisabraham/thechrisabrahamshow">github.com/chrisabraham/thechrisabrahamshow</a>.</p>' % FEED,
         "<h2>Audio</h2>",
         '<p>The audio stays on Spotify. Each player streams the episode straight from the feed, and <a href="%s">Spotify</a> remains the show\'s home.</p>' % SPOTIFY_SHOW,
         "<h2>Transcripts</h2>",
@@ -1759,7 +2077,7 @@ def build(show, eps):
         "<p>Links to books and gear on Amazon, in the colophon, the show notes, and the transcripts, carry Chris\'s Amazon Associates tag. As an Amazon Associate I earn from qualifying purchases.</p>",
         "</div>"])
     write("colophon.html", page("colophon.html", "Colophon: how Chris Abraham's podcast is made",
-                                "How Chris Abraham records and edits his podcast, who made the music and cover art, and how this site mirrors his Spotify feed every day.",
+                                "How Chris Abraham records and edits his podcast, who made the music and cover art, and how this site is built from the show feed every day.",
                                 body, keywords="colophon, Sony ICD UX570, Audacity, podcast credits", current="/colophon.html",
                                 ld={"@context": "https://schema.org", "@type": "AboutPage", "url": SITE + "/colophon.html", "name": "Colophon", "isPartOf": {"@id": SITE + "/#website"}, "about": {"@id": SITE + "/#series"}}))
 
@@ -1767,7 +2085,7 @@ def build(show, eps):
     body = "\n".join([
         '<div class="entry-body">',
         "<h1>Privacy</h1>",
-        "<p>This site is a static mirror of a podcast. It has no ads, no comments, no forms, and no sign-ups. Here is everything it does with visitor data.</p>",
+        "<p>This site is the website of The Chris Abraham Show podcast. It has no ads, no comments, no forms, and no sign-ups. Here is everything it does with visitor data.</p>",
         "<h2>Google Analytics</h2>",
         "<p>Google Analytics 4 counts visits and shows which episodes people read and how they found the site. Advertising features, ad storage, and Google signals are switched off for everyone, so nothing here is used to target ads. Visitors in the European Union, the EEA, the United Kingdom, and Switzerland get no analytics cookies; Google receives only cookieless pings from them. The same goes for anyone whose browser sends Global Privacy Control or Do Not Track. Everyone else may get Google's first-party <code>_ga</code> cookies, which hold a random identifier so a returning listener is counted once. The script waits until you scroll, tap, or type, or four seconds after the page loads. Block it however you like, including with <a href=\"https://tools.google.com/dlpage/gaoptout\">Google's opt-out add-on</a>, and the site works the same. Google's policy is at <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>.</p>",
         "<h2>Audio and Transcripts</h2>",
@@ -1798,8 +2116,20 @@ def build(show, eps):
     write("search.json", json.dumps(index, ensure_ascii=False, separators=(",", ":")))
 
     # 404
-    body = '<h1 class="archive-title">Not found</h1>\n<div class="entry-body"><p>There is no page at this address. Try the <a href="/archives.html">list of every episode</a>, the <a href="/search.html">search</a>, or the <a href="/">latest episode</a>.</p></div>'
+    body = '<h1 class="archive-title">Not found</h1>\\n<div class="entry-body"><p>There is no page at <code id="dead-path">this address</code>.</p><div id="did-you-mean"></div><p>Try the <a href="/archives.html">list of every episode</a>, the <a href="/articles.html">articles</a>, the <a href="/search.html">search</a>, or the <a href="/">latest episode</a>.</p></div><script>// 404 recovery for thechrisabrahamshow.com.\n// Input: dead path + list of live paths (from /sitemap.xml).\n// Exact slug under a different prefix, and known section guesses, redirect outright.\n// Otherwise rank live slugs by token overlap (stopwords out, trailing-s tolerant).\nvar SECTION_GUESSES = {\n  \'/episodes.html\':\'/archives.html\', \'/podcast.html\':\'/\', \'/index.xml\':\'/feed.xml\',\n  \'/articles/index.html\':\'/articles.html\', \'/blog.html\':\'/articles.html\', \'/blog\':\'/articles.html\'\n};\nvar STOP = {the:1,and:1,for:1,with:1,html:1,articles:1,episodes:1,article:1,episode:1};\nfunction tokens(s){\n  return s.toLowerCase().replace(/\\.html?$/,\'\').split(/[^a-z0-9]+/)\n    .filter(function(w){return w.length>2 && !STOP[w] && !/^\\d+$/.test(w);})\n    .map(function(w){return w.replace(/s$/,\'\');});\n}\nfunction suggest(path, live){\n  if (SECTION_GUESSES[path]) return {redirect: SECTION_GUESSES[path], suggestions: []};\n  var slug = path.split(\'/\').filter(Boolean).pop() || \'\';\n  if (slug && slug.indexOf(\'.\') === -1) slug += \'.html\';\n  var exact = live.filter(function(u){ return (u.split(\'/\').pop()||\'\') === slug && u !== path; });\n  if (exact.length === 1) return {redirect: exact[0], suggestions: []};\n  var want = tokens(path);\n  if (!want.length) return {redirect:null, suggestions:[]};\n  var scored = live.map(function(u){\n    var have = tokens(u), score = 0;\n    want.forEach(function(w){ if (have.indexOf(w) !== -1) score++; });\n    return {u:u, score:score, ratio: score / Math.max(want.length, have.length)};\n  }).filter(function(e){ return e.score >= Math.min(2, want.length) && e.ratio >= 0.34; })\n    .sort(function(a,b){ return b.ratio - a.ratio || b.score - a.score; }).slice(0,3);\n  return {redirect:null, suggestions:scored};\n}\n\n\n(function(){\n  var path = location.pathname;\n  var el = document.getElementById(\'dead-path\'); if (el) el.textContent = path;\n  if (window.gtag) gtag(\'event\', \'page_not_found\', {dead_path: path});\n  fetch(\'/sitemap.xml\').then(function(r){return r.text();}).then(function(xml){\n    var live = [], m, re = /<loc>https:\\/\\/thechrisabrahamshow\\.com([^<]+)<\\/loc>/g;\n    while ((m = re.exec(xml))) live.push(m[1]);\n    var out = suggest(path, live);\n    if (out.redirect) { location.replace(out.redirect); return; }\n    if (out.suggestions.length) {\n      var box = document.getElementById(\'did-you-mean\');\n      var html = \'<p>Closest matches:</p><ul>\';\n      out.suggestions.forEach(function(e){\n        var label = e.u.split(\'/\').pop().replace(/\\.html$/,\'\').replace(/-/g,\' \');\n        html += \'<li><a href="\' + e.u + \'">\' + label + \'</a></li>\';\n      });\n      box.innerHTML = html + \'</ul>\';\n    }\n  }).catch(function(){});\n})();\n</script>'
     write("404.html", page("404.html", "Page not found", "There is no page at this address.", body, robots="noindex"))
+
+    # human site map: every page, article, and episode on one page (2026-12-12)
+    sm = ['<h1 class="archive-title">Site map</h1>',
+          '<div class="entry-body"><p>Every page of this site on one page: the standing pages, the written articles, and the podcast episodes. Search engines read the same list in <a href="/sitemap.xml">sitemap.xml</a>, and AI tools in <a href="/llms.txt">llms.txt</a>.</p></div>',
+          '<h2>Pages</h2>', '<ul class="toc">']
+    sm += ['<li><a href="%s">%s</a></li>' % (u, t) for u, t in [("/", "Home: the latest episode"), ("/archives.html", "Archives: every episode"), ("/articles.html", "Articles"), ("/authors.html", "Authors"), ("/about.html", "About"), ("/colophon.html", "Colophon"), ("/privacy.html", "Privacy"), ("/glossary.html", "Glossary"), ("/show-index.html", "Index: people, places, and subjects"), ("/search.html", "Search")]]
+    sm += ['</ul>', '<h2>Articles</h2>', '<ul class="toc">']
+    sm += ['<li><a href="/%s">%s</a>, %s</li>' % (a["path"], e(a["title"]), nice(a["when"])) for a in arts]
+    sm += ['</ul>', '<h2>Episodes</h2>', '<ul class="toc">']
+    sm += ['<li><a href="/%s">%s</a>, %s</li>' % (ep["path"], e(ep["title"]), nice(when(ep))) for ep in reversed(eps)]
+    sm += ['</ul>']
+    write("sitemap.html", page("sitemap.html", "Site map: every page, article, and episode on this site", "The whole site on one page: the standing pages, every written article, and every podcast episode of The Chris Abraham Show, each with its date.", "\n".join(sm)))
 
     # sitemap and robots \u2014 each page also names its key image (the same image
     # its og:image carries: episode art, article art, or the show card), so
@@ -1822,6 +2152,7 @@ def build(show, eps):
         return SITE + card
     urls += [(SITE + "/articles.html", arts[0]["when"] if arts else None, CARD)] + [(SITE + "/" + a["path"], a["when"], art_card(a)) for a in arts]
     urls += [(SITE + "/authors.html", None, CARD)] + [(SITE + au["path"], None, CARD) for au in AUTHORS.values()]
+    urls += [(SITE + "/sitemap.html", None, CARD)]
     urls += [(SITE + "/" + SHOW_FEED, when(latest), None), (SITE + "/" + ARTICLES_FEED, arts[0]["when"] if arts else None, None)]
     def sm_url(u, d, img):
         s = "  <url><loc>%s</loc>%s" % (e(u), "<lastmod>%s</lastmod>" % d.date().isoformat() if d else "")
@@ -1831,9 +2162,10 @@ def build(show, eps):
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n%s\n</urlset>\n' % "\n".join(
         sm_url(u, d, img) for u, d, img in urls))
     write("robots.txt", ROBOTS % SITE)
-    lines = ["# %s" % NAME, "", "> %s" % show_desc, "",
+    lines = ["# %s" % NAME, "", "> %s is the long-form podcast of Chris Abraham, an SEO and AI search consultant in South Arlington, Virginia, and the founder of Gerris (gerriscorp.com, gerris.ai, gerris.io). It has run since %s." % (NAME, nice(when(first))), "",
+             "The show's own description, in Chris' words: %s" % show_desc, "",
              "Chris Abraham's podcast, %d episodes from %s to %s. Each episode page has the audio, show notes and, where Spotify has made one, a full transcript." % (total, nice(when(first)), nice(when(latest))),
-             "", "## Pages", "", "- [About](%s/about.html): where to listen and subscribe" % SITE, "- [Archives](%s/archives.html): every episode" % SITE, "- [Articles](%s/articles.html): written articles by the show's authors" % SITE, "- [Authors](%s/authors.html): everyone who writes here, with a page and an article list each" % SITE, "- [Articles feed](%s/articles.xml): the shadow edition — every article in one RSS feed, full text, each one also read aloud" % SITE, "- [Podcast feed](%s/podcast.xml): the show itself, mirrored from Spotify for Creators — the same episodes with the original audio, for any podcast app" % SITE, "- [Index](%s/show-index.html): people, places, and subjects, with the episodes where each appears" % SITE,
+             "", "## Pages", "", "- [About](%s/about.html): where to listen and subscribe" % SITE, "- [Archives](%s/archives.html): every episode" % SITE, "- [Articles](%s/articles.html): written articles by the show's authors" % SITE, "- [Authors](%s/authors.html): everyone who writes here, with a page and an article list each" % SITE, "- [Articles feed](%s/articles.xml): the shadow edition — every article in one RSS feed, full text" % SITE, "- [Podcast feed](%s/podcast.xml): the show itself — every episode with the original audio, for any podcast app" % SITE, "- [Index](%s/show-index.html): people, places, and subjects, with the episodes where each appears" % SITE, "- [Site map](%s/sitemap.html): every page, article, and episode on one page" % SITE,
              "- [Full show notes](%s/llms-full.txt): every episode's notes in one plain text file" % SITE, "", "## Episodes", ""]
     lines += ["- [%s](%s/%s): %s%s" % (ep["title"], SITE, ep["path"], nice(when(ep)), ", " + clock(seconds(ep["duration"])) if seconds(ep["duration"]) else "") for ep in reversed(eps)]
     if arts:

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1280" viewBox="0 0 1920 1280">
+<title>Follow the Medicine, by Eunice</title>
+<desc>Black and amber ink doodle: on the left a doctor sits at a patient's bedside holding his hand, a named chart on the bed and a warm sun at the window; on the right a cold laboratory of flasks, test tubes, clipboards, data charts, an atom, and a distant mushroom cloud.</desc>
+<rect x="0" y="0" width="1920" height="1280" fill="#f8efdb"/>
+<ellipse cx="470" cy="650" rx="440" ry="490" fill="#b45309" opacity="0.10"/>
+<g fill="none" stroke="#2b2118" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+  <!-- dotted divider between the two words -->
+  <path d="M962 90 L956 1190" stroke-width="5" stroke-dasharray="2 30"/>
+  <!-- sun at the window, left -->
+  <circle cx="212" cy="212" r="54" stroke="#b45309"/>
+  <path d="M212 128 L212 100 M212 296 L212 324 M128 212 L100 212 M296 212 L324 212 M153 153 L133 133 M271 153 L291 133 M153 271 L133 291 M271 271 L291 291" stroke="#b45309" stroke-width="6"/>
+  <!-- heart above the bed -->
+  <path d="M480 348 C 432 288 362 306 376 366 C 386 406 442 436 480 470 C 518 436 574 406 584 366 C 598 306 528 288 480 348 Z" fill="#b45309" stroke="#b45309" opacity="0.9"/>
+  <!-- bed -->
+  <path d="M150 560 L150 905 M150 832 L832 832 M832 742 L832 905 M182 905 L182 962 M800 905 L800 962 M150 792 L832 792"/>
+  <!-- pillow and patient -->
+  <path d="M222 752 Q285 728 348 752 L348 778 L222 778 Z"/>
+  <circle cx="287" cy="712" r="38"/>
+  <path d="M252 700 Q287 668 322 700" stroke-width="6"/>
+  <!-- blanket mound -->
+  <path d="M252 792 Q 400 692 590 752 Q 720 788 832 782"/>
+  <path d="M420 742 Q 430 768 425 790 M600 762 Q 612 778 610 792" stroke-width="5"/>
+  <!-- patient's arm reaching out of the blanket -->
+  <path d="M428 748 Q 478 730 522 760"/>
+  <circle cx="528" cy="763" r="9"/>
+  <!-- doctor on a stool, holding the patient's hand -->
+  <circle cx="657" cy="638" r="42"/>
+  <path d="M657 680 L642 802 Q657 818 672 802 L674 692"/>
+  <path d="M634 692 Q657 744 680 692" stroke-width="5"/>
+  <path d="M657 742 Q652 778 642 796 M642 796 L634 804" stroke-width="5"/>
+  <circle cx="632" cy="808" r="8" stroke-width="5"/>
+  <path d="M650 716 Q 585 742 532 762"/>
+  <path d="M645 802 L582 866 L588 908 M670 802 L642 862 L650 908"/>
+  <path d="M598 908 L724 908 M618 908 L604 978 M704 908 L718 978 M612 946 L712 946" stroke-width="6"/>
+  <!-- chart hanging on the footboard, with a name line -->
+  <g stroke-width="5">
+    <path d="M846 716 L946 716 L946 852 L846 852 Z"/>
+    <path d="M878 716 L878 700 L914 700 L914 716"/>
+    <path d="M862 748 L930 748" stroke="#b45309" stroke-width="7"/>
+    <path d="M862 782 L930 782 M862 810 L912 810"/>
+  </g>
+  <!-- ground line -->
+  <path d="M92 1006 L1832 1006" stroke-width="5"/>
+</g>
+<g fill="none" stroke="#2b2118" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+  <!-- clipboard -->
+  <g transform="rotate(-4 1150 300)">
+    <path d="M1090 228 L1210 228 L1210 388 L1090 388 Z"/>
+    <path d="M1132 214 L1168 214 L1168 234 L1132 234 Z" stroke-width="5"/>
+    <path d="M1110 272 L1190 272 M1110 302 L1190 302 M1110 332 L1190 332 M1110 360 L1162 360" stroke-width="5"/>
+  </g>
+  <!-- wall data chart -->
+  <path d="M1268 218 L1442 218 L1442 338 L1268 338 Z"/>
+  <path d="M1288 306 L1328 268 L1368 288 L1408 242" stroke="#b45309"/>
+  <path d="M1288 318 L1422 318" stroke-width="4"/>
+  <!-- mushroom cloud, far right -->
+  <path d="M1698 292 Q1682 208 1766 200 Q1808 148 1872 192 Q1932 184 1926 258 Q1934 312 1862 306 L1772 306 Q1704 310 1698 292 Z" transform="translate(-52 0)"/>
+  <path d="M1772 306 Q1790 372 1778 428 L1840 428 Q1828 372 1842 306" transform="translate(-52 0)"/>
+  <path d="M1708 446 Q1808 422 1908 446" transform="translate(-52 0)" stroke-width="5"/>
+  <!-- atom above the flasks -->
+  <circle cx="1472" cy="478" r="15" fill="#2b2118"/>
+  <ellipse cx="1472" cy="478" rx="128" ry="46"/>
+  <ellipse cx="1472" cy="478" rx="128" ry="46" transform="rotate(60 1472 478)"/>
+  <ellipse cx="1472" cy="478" rx="128" ry="46" transform="rotate(120 1472 478)" stroke="#b45309"/>
+  <!-- bench -->
+  <path d="M1090 882 L1832 882 M1132 882 L1132 986 M1790 882 L1790 986 M1132 950 L1790 950"/>
+  <!-- erlenmeyer flask -->
+  <path d="M1172 700 L1172 792 L1122 880 L1302 880 L1252 792 L1252 700 M1158 700 L1266 700"/>
+  <path d="M1149 838 L1275 838 L1302 880 L1122 880 Z" fill="#b45309" opacity="0.5" stroke="none"/>
+  <circle cx="1184" cy="812" r="7" stroke="#b45309" stroke-width="5"/>
+  <circle cx="1228" cy="796" r="5" stroke="#b45309" stroke-width="5"/>
+  <circle cx="1252" cy="820" r="6" stroke="#b45309" stroke-width="5"/>
+  <circle cx="1196" cy="648" r="8" stroke-width="5"/>
+  <circle cx="1236" cy="612" r="6" stroke-width="5"/>
+  <!-- round flask -->
+  <circle cx="1472" cy="818" r="62"/>
+  <path d="M1454 762 L1454 706 M1490 762 L1490 706 M1442 706 L1502 706"/>
+  <path d="M1424 824 A62 62 0 0 0 1520 824 Z" fill="#b45309" opacity="0.5" stroke="none"/>
+  <circle cx="1472" cy="652" r="7" stroke-width="5"/>
+  <!-- test tubes in a rack -->
+  <path d="M1598 802 L1762 802 M1598 880 L1762 880 M1612 802 L1612 880 M1748 802 L1748 880" stroke-width="6"/>
+  <path d="M1626 746 L1626 846 Q1626 870 1638 870 Q1650 870 1650 846 L1650 746"/>
+  <path d="M1668 746 L1668 846 Q1668 870 1680 870 Q1692 870 1692 846 L1692 746"/>
+  <path d="M1710 746 L1710 846 Q1710 870 1722 870 Q1734 870 1734 846 L1734 746"/>
+  <path d="M1668 800 L1692 800 L1692 846 Q1692 870 1680 870 Q1668 870 1668 846 Z" fill="#b45309" opacity="0.5" stroke="none"/>
+</g>
+</svg>

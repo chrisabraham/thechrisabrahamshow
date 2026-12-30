@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1280" viewBox="0 0 1920 1280">
+<title>Let Them Eat Lobster Salad, by Eunice</title>
+<desc>Black and amber ink doodle: at a restaurant table a crowned heiress holds up her phone beside a platter where a lobster sits on a salad, its cloche lifted and leaning nearby; at the right a woman holding a baby looks down at a texted menu on her own phone, and behind them all stands a small guillotine.</desc>
+<rect x="0" y="0" width="1920" height="1280" fill="#f8efdb"/>
+<ellipse cx="880" cy="640" rx="360" ry="330" fill="#b45309" opacity="0.10"/>
+<ellipse cx="1620" cy="520" rx="250" ry="330" fill="#b45309" opacity="0.10"/>
+<g fill="none" stroke="#2b2118" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+  <!-- ===== sparkles ===== -->
+  <path d="M520 170 L520 230 M490 200 L550 200" stroke="#b45309" stroke-width="6"/>
+  <path d="M1240 220 L1240 270 M1215 245 L1265 245" stroke="#b45309" stroke-width="5"/>
+  <path d="M700 120 L700 160 M680 140 L720 140" stroke="#b45309" stroke-width="5"/>
+  <circle cx="1180" cy="330" r="7" stroke="#b45309" stroke-width="5"/>
+  <circle cx="420" cy="360" r="7" stroke="#b45309" stroke-width="5"/>
+  <circle cx="1470" cy="180" r="7" stroke="#b45309" stroke-width="5"/>
+
+  <!-- ===== the guillotine, back right ===== -->
+  <g stroke-width="6">
+    <path d="M1560 830 L1560 250"/>
+    <path d="M1740 830 L1740 250"/>
+    <path d="M1530 250 L1770 250"/>
+    <path d="M1560 290 L1740 250 L1740 330 L1560 370 Z" fill="#b45309" opacity="0.55"/>
+    <path d="M1650 250 L1650 470" stroke-width="4"/>
+    <path d="M1560 830 L1740 830"/>
+    <path d="M1590 880 L1710 880 L1690 960 L1610 960 Z"/>
+    <path d="M1470 970 L1830 970" stroke="#b45309" stroke-width="5"/>
+  </g>
+
+  <!-- ===== the table ===== -->
+  <path d="M430 800 C650 760 1150 760 1370 800 C1150 850 650 850 430 800 Z"/>
+  <path d="M560 835 L520 1090"/>
+  <path d="M1240 835 L1280 1090"/>
+  <path d="M480 1095 L1320 1095" stroke="#b45309" stroke-width="5"/>
+
+  <!-- ===== the cloche, lifted and leaning on the table at left ===== -->
+  <g>
+    <path d="M470 760 C470 660 545 610 620 610 C695 610 770 660 770 760" transform="rotate(-18 620 700)"/>
+    <circle cx="560" cy="585" r="14" transform="rotate(-18 620 700)"/>
+    <path d="M445 765 L795 765" transform="rotate(-18 620 700)"/>
+  </g>
+
+  <!-- ===== the platter and the salad ===== -->
+  <ellipse cx="950" cy="752" rx="270" ry="36"/>
+  <path d="M770 740 C790 700 830 715 850 695 C875 720 905 690 935 705 C960 682 995 712 1020 695 C1050 718 1085 700 1110 725 C1125 712 1145 728 1150 742" stroke="#b45309" stroke-width="6"/>
+
+  <!-- ===== the lobster ===== -->
+  <g>
+    <!-- tail, curling left -->
+    <path d="M838 700 C790 712 748 705 722 678 C752 668 762 640 745 615 C790 622 838 640 862 668" fill="#b45309" opacity="0.35"/>
+    <path d="M800 655 C785 668 782 688 792 705" stroke-width="5"/>
+    <path d="M762 638 C748 652 746 672 756 690" stroke-width="5"/>
+    <!-- body -->
+    <ellipse cx="950" cy="688" rx="105" ry="44" fill="#b45309" opacity="0.35"/>
+    <path d="M905 652 C900 668 900 700 908 722" stroke-width="5"/>
+    <path d="M955 646 C950 665 950 705 958 726" stroke-width="5"/>
+    <path d="M1002 655 C998 672 1000 700 1006 718" stroke-width="5"/>
+    <!-- legs -->
+    <path d="M880 725 L855 758 M930 730 L915 765 M985 728 L985 762 M1030 715 L1058 745" stroke-width="5"/>
+    <!-- claws -->
+    <path d="M1045 668 C1095 620 1155 640 1150 685 C1146 722 1090 730 1062 705 C1090 700 1100 685 1092 668 C1078 682 1058 682 1045 668 Z" fill="#b45309" opacity="0.55"/>
+    <path d="M852 655 C815 610 755 622 758 662 C760 695 810 705 838 685 C812 682 800 668 808 652 C822 664 840 664 852 655 Z" fill="#b45309" opacity="0.55"/>
+    <!-- antennae -->
+    <path d="M1035 660 C1110 600 1180 590 1245 615" stroke="#b45309" stroke-width="5"/>
+    <path d="M1040 675 C1105 640 1165 645 1215 672" stroke="#b45309" stroke-width="5"/>
+    <!-- eyes -->
+    <circle cx="1042" cy="655" r="6" fill="#2b2118"/>
+    <circle cx="1028" cy="648" r="6" fill="#2b2118"/>
+  </g>
+
+  <!-- ===== the heiress, left ===== -->
+  <g>
+    <!-- crown -->
+    <path d="M238 372 L252 318 L282 356 L308 308 L334 356 L364 318 L378 372 Z" fill="#b45309" opacity="0.7"/>
+    <circle cx="308" cy="290" r="7" stroke="#b45309" stroke-width="5"/>
+    <!-- head and hair -->
+    <circle cx="308" cy="425" r="54"/>
+    <path d="M254 420 C240 500 250 560 268 600 M362 420 C376 500 366 560 348 600" stroke-width="6"/>
+    <circle cx="288" cy="420" r="5" fill="#2b2118" stroke="none"/>
+    <circle cx="328" cy="420" r="5" fill="#2b2118" stroke="none"/>
+    <path d="M290 452 C300 460 316 460 326 452" stroke-width="5"/>
+    <!-- gown -->
+    <path d="M308 480 C270 560 235 760 205 1085 L415 1085 C385 760 348 560 308 480 Z"/>
+    <path d="M232 880 C300 905 330 905 388 880" stroke="#b45309" stroke-width="5"/>
+    <!-- arm out, holding the phone toward the table -->
+    <path d="M340 540 C400 570 440 590 478 596"/>
+    <rect x="472" y="556" width="42" height="72" rx="8" transform="rotate(14 493 592)"/>
+    <path d="M484 578 L502 574 M483 596 L501 592" stroke="#b45309" stroke-width="4" transform="rotate(14 493 592)"/>
+    <!-- other arm, hand on hip -->
+    <path d="M278 545 C240 590 232 640 246 690"/>
+  </g>
+  <!-- her speech bubble: the menu, sent -->
+  <g stroke-width="5">
+    <path d="M560 300 L760 300 L760 440 L620 440 L590 490 L585 440 L560 440 Z" fill="#f8efdb"/>
+    <path d="M585 335 L735 335 M585 368 L705 368 M585 401 L720 401" stroke="#b45309"/>
+  </g>
+
+  <!-- ===== the nanny, right foreground, baby in one arm, phone in the other ===== -->
+  <g>
+    <circle cx="1405" cy="640" r="46"/>
+    <path d="M1362 628 C1350 560 1372 520 1405 505 C1438 520 1460 560 1448 628" stroke-width="6"/>
+    <circle cx="1388" cy="636" r="4" fill="#2b2118" stroke="none"/>
+    <circle cx="1422" cy="636" r="4" fill="#2b2118" stroke="none"/>
+    <path d="M1390 664 C1398 670 1412 670 1420 664" stroke-width="5"/>
+    <!-- body -->
+    <path d="M1405 688 C1372 780 1358 920 1352 1085 L1462 1085 C1455 920 1440 780 1405 688 Z"/>
+    <!-- arm cradling the baby -->
+    <path d="M1372 760 C1330 800 1322 850 1340 895 C1370 920 1420 915 1442 885"/>
+    <!-- the baby bundle -->
+    <path d="M1338 830 C1368 800 1428 805 1448 845 C1430 885 1370 892 1348 868 C1336 855 1332 845 1338 830 Z" fill="#b45309" opacity="0.30"/>
+    <circle cx="1432" cy="822" r="17"/>
+    <!-- other arm down to the phone -->
+    <path d="M1440 765 C1475 830 1488 890 1482 945"/>
+    <rect x="1462" y="940" width="40" height="68" rx="8" transform="rotate(-10 1482 974)"/>
+  </g>
+  <!-- her text bubble: the reply -->
+  <g stroke-width="5">
+    <path d="M1150 420 L1330 420 L1330 520 L1210 520 L1185 562 L1182 520 L1150 520 Z" fill="#f8efdb"/>
+    <path d="M1175 455 L1305 455 M1175 485 L1275 485" stroke="#b45309"/>
+  </g>
+</g>
+</svg>

@@ -1,6 +1,8 @@
 # The Chris Abraham Show
 
-> tl;dr: Just a 56-year-old cisgender white male mansplaining his own self-importance. But good. Full Summary: The musings of Chris Abraham as he aspires to know the world and himself while getting healthy, losing weight, becoming fit, and running his small business while living in South Arlington, Virginia. Walk with him a while and see what's up.
+> The Chris Abraham Show is the long-form podcast of Chris Abraham, an SEO and AI search consultant in South Arlington, Virginia, and the founder of Gerris (gerriscorp.com, gerris.ai, gerris.io). It has run since June 12, 2019.
+
+The show's own description, in Chris' words: tl;dr: Just a 56-year-old cisgender white male mansplaining his own self-importance. But good. Full Summary: The musings of Chris Abraham as he aspires to know the world and himself while getting healthy, losing weight, becoming fit, and running his small business while living in South Arlington, Virginia. Walk with him a while and see what's up.
 
 Chris Abraham's podcast, 459 episodes from June 12, 2019 to October 25, 2026. Each episode page has the audio, show notes and, where Spotify has made one, a full transcript.
 
@@ -10,9 +12,10 @@ Chris Abraham's podcast, 459 episodes from June 12, 2019 to October 25, 2026. Ea
 - [Archives](https://thechrisabrahamshow.com/archives.html): every episode
 - [Articles](https://thechrisabrahamshow.com/articles.html): written articles by the show's authors
 - [Authors](https://thechrisabrahamshow.com/authors.html): everyone who writes here, with a page and an article list each
-- [Articles feed](https://thechrisabrahamshow.com/articles.xml): the shadow edition — every article in one RSS feed, full text, each one also read aloud
-- [Podcast feed](https://thechrisabrahamshow.com/podcast.xml): the show itself, mirrored from Spotify for Creators — the same episodes with the original audio, for any podcast app
+- [Articles feed](https://thechrisabrahamshow.com/articles.xml): the shadow edition — every article in one RSS feed, full text
+- [Podcast feed](https://thechrisabrahamshow.com/podcast.xml): the show itself — every episode with the original audio, for any podcast app
 - [Index](https://thechrisabrahamshow.com/show-index.html): people, places, and subjects, with the episodes where each appears
+- [Site map](https://thechrisabrahamshow.com/sitemap.html): every page, article, and episode on one page
 - [Full show notes](https://thechrisabrahamshow.com/llms-full.txt): every episode's notes in one plain text file
 
 ## Episodes
@@ -479,6 +482,247 @@ Chris Abraham's podcast, 459 episodes from June 12, 2019 to October 25, 2026. Ea
 
 ## Articles
 
+- [Everything Except the Invasion](https://thechrisabrahamshow.com/articles/everything-except-the-invasion.html): December 29, 2026
+- [Give Him His Flowers](https://thechrisabrahamshow.com/articles/give-him-his-flowers.html): December 29, 2026
+- [The Delta Is How He Rules](https://thechrisabrahamshow.com/articles/the-delta-is-how-he-rules.html): December 29, 2026
+- [Socialism Needs a World Without Hawks](https://thechrisabrahamshow.com/articles/socialism-needs-a-world-without-hawks.html): December 29, 2026
+- [The Aviary Is Not a Strategy](https://thechrisabrahamshow.com/articles/the-aviary-is-not-a-strategy.html): December 29, 2026
+- [Shadow Helped](https://thechrisabrahamshow.com/articles/shadow-helped.html): December 29, 2026
+- [Then Let Me Be Evil](https://thechrisabrahamshow.com/articles/then-let-me-be-evil.html): December 29, 2026
+- [A Tribe of One](https://thechrisabrahamshow.com/articles/a-tribe-of-one.html): December 29, 2026
+- [You Come at the King, You Best Not Miss](https://thechrisabrahamshow.com/articles/you-come-at-the-king-you-best-not-miss.html): December 29, 2026
+- [Being Yourself Gets You Rejected More and Divorced Less](https://thechrisabrahamshow.com/articles/being-yourself-gets-you-rejected-more-and-divorced-less.html): December 29, 2026
+- [Checks and Balances Are Not Checks and Fixes](https://thechrisabrahamshow.com/articles/checks-and-balances-are-not-checks-and-fixes.html): December 29, 2026
+- [Neuromancer Is Bartleby, the Scrivener](https://thechrisabrahamshow.com/articles/neuromancer-is-bartleby.html): December 29, 2026
+- [Marry the Inventory, Not the Blueprint](https://thechrisabrahamshow.com/articles/marry-the-inventory-not-the-blueprint.html): December 29, 2026
+- [Don't Hold Your Tummy In](https://thechrisabrahamshow.com/articles/dont-hold-your-tummy-in.html): December 29, 2026
+- [Immigrant Is Not a Synonym](https://thechrisabrahamshow.com/articles/immigrant-is-not-a-synonym.html): December 29, 2026
+- [Nobody Is Being Disappeared](https://thechrisabrahamshow.com/articles/nobody-is-being-disappeared.html): December 29, 2026
+- [I'm Fabulous and I Choose You](https://thechrisabrahamshow.com/articles/im-fabulous-and-i-choose-you.html): December 29, 2026
+- [Marry Her Again Every Morning](https://thechrisabrahamshow.com/articles/marry-her-again-every-morning.html): December 29, 2026
+- [The Chris Abraham Manifesto, by Eunice](https://thechrisabrahamshow.com/articles/the-chris-abraham-manifesto-by-eunice.html): December 29, 2026
+- [The Country Finally Caught Up With Me](https://thechrisabrahamshow.com/articles/the-country-finally-caught-up-with-me.html): December 27, 2026
+- [Weapon of War Is the Whole Point](https://thechrisabrahamshow.com/articles/weapon-of-war-is-the-whole-point.html): December 27, 2026
+- [Don't Tread on Me, Said the Liberal](https://thechrisabrahamshow.com/articles/dont-tread-on-me-said-the-liberal.html): December 26, 2026
+- [The Invading Army](https://thechrisabrahamshow.com/articles/the-invading-army.html): December 26, 2026
+- [Rome Would Make Me Leave the Lodge](https://thechrisabrahamshow.com/articles/rome-would-make-me-leave-the-lodge.html): December 26, 2026
+- [They Were Never Talking About You](https://thechrisabrahamshow.com/articles/they-were-never-talking-about-you.html): December 26, 2026
+- [Plan B](https://thechrisabrahamshow.com/articles/plan-b.html): December 25, 2026
+- [The Insurance Policy](https://thechrisabrahamshow.com/articles/the-insurance-policy.html): December 25, 2026
+- [Rednecks May Hate Rednecks, but They Hate the Elite More](https://thechrisabrahamshow.com/articles/rednecks-may-hate-rednecks-but-they-hate-the-elite-more.html): December 25, 2026
+- [It's Not Team Sports](https://thechrisabrahamshow.com/articles/its-not-team-sports.html): December 25, 2026
+- [Nobody Hates a Redneck Like Another Redneck](https://thechrisabrahamshow.com/articles/nobody-hates-a-redneck-like-another-redneck.html): December 25, 2026
+- [The Original Defiled Monastery](https://thechrisabrahamshow.com/articles/the-original-defiled-monastery.html): December 25, 2026
+- [Christians Love Being the Minority](https://thechrisabrahamshow.com/articles/christians-love-being-the-minority.html): December 25, 2026
+- [Price Is a Report on Scarcity, Not a Verdict on Worth](https://thechrisabrahamshow.com/articles/price-is-a-report-on-scarcity-not-a-verdict-on-worth.html): December 24, 2026
+- [America Is Not Uniquely Unclean](https://thechrisabrahamshow.com/articles/america-is-not-uniquely-unclean.html): December 24, 2026
+- [The Eighty Percent Were Fine](https://thechrisabrahamshow.com/articles/the-eighty-percent-were-fine.html): December 24, 2026
+- [Yours Truly, Ray Gunn](https://thechrisabrahamshow.com/articles/yours-truly-ray-gunn.html): December 24, 2026
+- [Laws Are Like Copyrights](https://thechrisabrahamshow.com/articles/laws-are-like-copyrights.html): December 23, 2026
+- [The Horse Must Die at 12:01](https://thechrisabrahamshow.com/articles/the-horse-must-die-at-1201.html): December 23, 2026
+- [The Year in Essays](https://thechrisabrahamshow.com/articles/the-year-in-essays.html): December 23, 2026
+- [Rebels, Empires, and the Ampelmännchen](https://thechrisabrahamshow.com/articles/rebels-empires-and-the-ampelmannchen.html): December 22, 2026
+- [The Transition Is Death](https://thechrisabrahamshow.com/articles/the-transition-is-death.html): December 22, 2026
+- [Twentieth Grade](https://thechrisabrahamshow.com/articles/twentieth-grade.html): December 22, 2026
+- [Once You Birth Your Text](https://thechrisabrahamshow.com/articles/once-you-birth-your-text.html): December 21, 2026
+- [Adults in the Room](https://thechrisabrahamshow.com/articles/adults-in-the-room.html): December 20, 2026
+- [Government Cheese](https://thechrisabrahamshow.com/articles/government-cheese-is-not-west-african.html): December 20, 2026
+- [It Wasn't Me, Copper](https://thechrisabrahamshow.com/articles/it-wasnt-me-copper.html): December 20, 2026
+- [No Force Field](https://thechrisabrahamshow.com/articles/no-force-field.html): December 20, 2026
+- [The House Always Wins](https://thechrisabrahamshow.com/articles/the-house-always-wins.html): December 20, 2026
+- [Refugee Is a Legal Status](https://thechrisabrahamshow.com/articles/refugee-is-a-legal-status.html): December 19, 2026
+- [How Gently, How Violently, How Permanently](https://thechrisabrahamshow.com/articles/how-gently-how-violently-how-permanently.html): December 19, 2026
+- [The Difference Is Whose It Is](https://thechrisabrahamshow.com/articles/the-difference-is-whose-it-is.html): December 19, 2026
+- [Too Much Fear for Too Few Bodies](https://thechrisabrahamshow.com/articles/too-much-fear-for-too-few-bodies.html): December 18, 2026
+- [Twenty Days Is a Deadline, Not a Sentence](https://thechrisabrahamshow.com/articles/twenty-days-is-a-deadline.html): December 18, 2026
+- [For the Victims: The Epstein Law Is the Patriot Act With Better Wrapping](https://thechrisabrahamshow.com/articles/for-the-victims.html): December 18, 2026
+- [My Parents Were Looksmaxxing Me Before I Hit Puberty](https://thechrisabrahamshow.com/articles/my-parents-were-looksmaxxing-me.html): December 18, 2026
+- [Ancillary to Epstein](https://thechrisabrahamshow.com/articles/ancillary-to-epstein.html): December 17, 2026
+- [Look, a Snipe; Beware, the Drop Bear](https://thechrisabrahamshow.com/articles/look-a-snipe-beware-the-drop-bear.html): December 17, 2026
+- [Lorton](https://thechrisabrahamshow.com/articles/lorton.html): December 17, 2026
+- [Precedent Is a Cope](https://thechrisabrahamshow.com/articles/precedent-is-a-cope.html): December 17, 2026
+- [Shouldness](https://thechrisabrahamshow.com/articles/shouldness.html): December 17, 2026
+- [Tactical Hospitality](https://thechrisabrahamshow.com/articles/tactical-hospitality.html): December 17, 2026
+- [The Collapsing Bridge](https://thechrisabrahamshow.com/articles/the-collapsing-bridge.html): December 17, 2026
+- [The Inoculation](https://thechrisabrahamshow.com/articles/the-inoculation.html): December 17, 2026
+- [The Man Who Wouldn't Say Should](https://thechrisabrahamshow.com/articles/the-man-who-wouldnt-say-should.html): December 17, 2026
+- [The Sin Eater](https://thechrisabrahamshow.com/articles/the-sin-eater.html): December 17, 2026
+- [The Sunday Dinner](https://thechrisabrahamshow.com/articles/the-sunday-dinner.html): December 17, 2026
+- [The Third Position](https://thechrisabrahamshow.com/articles/the-third-position.html): December 17, 2026
+- [The Whipping Post](https://thechrisabrahamshow.com/articles/the-whipping-post.html): December 17, 2026
+- [Envy Discretion](https://thechrisabrahamshow.com/articles/envy-discretion.html): December 16, 2026
+- [Getting Dead Doesn't Care Why](https://thechrisabrahamshow.com/articles/getting-dead-doesnt-care-why.html): December 16, 2026
+- [Mutual Exploitation Is Symbiosis](https://thechrisabrahamshow.com/articles/mutual-exploitation.html): December 16, 2026
+- [They Took Back the Cockpit](https://thechrisabrahamshow.com/articles/they-took-back-the-cockpit.html): December 16, 2026
+- [We've Always Been at War With Eurasia](https://thechrisabrahamshow.com/articles/weve-always-been-at-war-with-eurasia.html): December 16, 2026
+- [Adventure: The Cave Is Fifty Years Old](https://thechrisabrahamshow.com/articles/adventure-the-cave-is-fifty-years-old.html): December 15, 2026
+- [Completely Backwards](https://thechrisabrahamshow.com/articles/completely-backwards.html): December 15, 2026
+- [Rehabilitation Is the PR of Incarceration](https://thechrisabrahamshow.com/articles/rehabilitation-is-the-pr-of-incarceration.html): December 15, 2026
+- [A France in the Darkness](https://thechrisabrahamshow.com/articles/a-france-in-the-darkness.html): December 15, 2026
+- [A Glossary of Conspiracies](https://thechrisabrahamshow.com/articles/a-glossary-of-conspiracies.html): December 15, 2026
+- [Fairweather Free](https://thechrisabrahamshow.com/articles/fairweather-free.html): December 15, 2026
+- [Grandpa Wasn't a Nazi](https://thechrisabrahamshow.com/articles/grandpa-wasnt-a-nazi.html): December 15, 2026
+- [The Fare Beat](https://thechrisabrahamshow.com/articles/the-fare-beat.html): December 15, 2026
+- [The Guarantor](https://thechrisabrahamshow.com/articles/the-guarantor.html): December 15, 2026
+- [The Hand You Never Play](https://thechrisabrahamshow.com/articles/the-hand-you-never-play.html): December 15, 2026
+- [A Great Coincidence](https://thechrisabrahamshow.com/articles/a-great-coincidence.html): December 14, 2026
+- [Tar Baby](https://thechrisabrahamshow.com/articles/tar-baby.html): December 14, 2026
+- [The Gratitude Test](https://thechrisabrahamshow.com/articles/the-gratitude-test.html): December 14, 2026
+- [You Will Not Die in a School Shooting](https://thechrisabrahamshow.com/articles/you-will-not-die-in-a-school-shooting.html): December 14, 2026
+- [A Portal, Not an Exile](https://thechrisabrahamshow.com/articles/a-portal-not-an-exile.html): December 13, 2026
+- [Everybody Becomes Their Mother](https://thechrisabrahamshow.com/articles/everybody-becomes-their-mother.html): December 13, 2026
+- [Fate and Be There](https://thechrisabrahamshow.com/articles/fate-and-be-there.html): December 13, 2026
+- [Glance, Dude, Glance](https://thechrisabrahamshow.com/articles/glance-dude-glance.html): December 13, 2026
+- [May Your Heart Soften](https://thechrisabrahamshow.com/articles/may-your-heart-soften.html): December 13, 2026
+- [Not a Backstop but an Accelerant](https://thechrisabrahamshow.com/articles/not-a-backstop-but-an-accelerant.html): December 13, 2026
+- [The Cult of Barbara](https://thechrisabrahamshow.com/articles/the-cult-of-barbara.html): December 13, 2026
+- [The Exploitation Paradox](https://thechrisabrahamshow.com/articles/the-exploitation-paradox.html): December 13, 2026
+- [The Gold Watch Bargain](https://thechrisabrahamshow.com/articles/the-gold-watch-bargain.html): December 13, 2026
+- [Two Clauses and a Comma](https://thechrisabrahamshow.com/articles/two-clauses-and-a-comma.html): December 13, 2026
+- [Who Is "We," Kemosabe?](https://thechrisabrahamshow.com/articles/who-is-we-kemosabe.html): December 13, 2026
+- [Collecting Scalps](https://thechrisabrahamshow.com/articles/collecting-scalps.html): December 12, 2026
+- [Eliza](https://thechrisabrahamshow.com/articles/eliza.html): December 12, 2026
+- [Exploitation Is a Job](https://thechrisabrahamshow.com/articles/exploitation-is-a-job.html): December 12, 2026
+- [Five Out, Two In](https://thechrisabrahamshow.com/articles/five-out-two-in.html): December 12, 2026
+- [Poor in America, Dead Anywhere Else](https://thechrisabrahamshow.com/articles/poor-in-america-dead-anywhere-else.html): December 12, 2026
+- [The Choice Is Poverty or Not Existing](https://thechrisabrahamshow.com/articles/poverty-or-not-existing.html): December 12, 2026
+- [The Bag of Money Is Rung One](https://thechrisabrahamshow.com/articles/the-bag-of-money.html): December 12, 2026
+- [The Enclave](https://thechrisabrahamshow.com/articles/the-enclave.html): December 12, 2026
+- [The Grateful Cockroach](https://thechrisabrahamshow.com/articles/the-grateful-cockroach.html): December 12, 2026
+- [The Stuff](https://thechrisabrahamshow.com/articles/the-stuff.html): December 12, 2026
+- [Thirty Years](https://thechrisabrahamshow.com/articles/thirty-years.html): December 12, 2026
+- [Count the Gates, Not the People](https://thechrisabrahamshow.com/articles/count-the-gates-not-the-people.html): December 11, 2026
+- [Is This the Tipping Point? Let Them Eat Lobster Salad](https://thechrisabrahamshow.com/articles/let-them-eat-lobster-salad.html): December 11, 2026
+- [Not Even One Person](https://thechrisabrahamshow.com/articles/not-even-one-person.html): December 11, 2026
+- [Sixty Thousand Liars](https://thechrisabrahamshow.com/articles/sixty-thousand-liars.html): December 11, 2026
+- [Someone Else's Problem](https://thechrisabrahamshow.com/articles/someone-elses-problem.html): December 11, 2026
+- [The Long Con](https://thechrisabrahamshow.com/articles/the-long-con.html): December 11, 2026
+- [Follow the Medicine](https://thechrisabrahamshow.com/articles/follow-the-medicine.html): December 10, 2026
+- [Galloped to Death](https://thechrisabrahamshow.com/articles/galloped-to-death.html): December 10, 2026
+- [It Was Never the Thousand](https://thechrisabrahamshow.com/articles/it-was-never-the-thousand.html): December 10, 2026
+- [The Invoice Was Always Ours](https://thechrisabrahamshow.com/articles/the-invoice-was-always-ours.html): December 10, 2026
+- [The Real Fringe Is to the Right of Attila the Hun](https://thechrisabrahamshow.com/articles/the-real-fringe.html): December 10, 2026
+- [The Unshaken Room](https://thechrisabrahamshow.com/articles/the-unshaken-room.html): December 10, 2026
+- [Way Too Mature](https://thechrisabrahamshow.com/articles/way-too-mature.html): December 10, 2026
+- [More Flawed Than Heroic](https://thechrisabrahamshow.com/articles/more-flawed-than-heroic.html): December 9, 2026
+- [The King's Venison](https://thechrisabrahamshow.com/articles/the-kings-venison.html): December 9, 2026
+- [The Taste of Human Flesh](https://thechrisabrahamshow.com/articles/the-taste-of-human-flesh.html): December 9, 2026
+- [Fuck the Police, Federally](https://thechrisabrahamshow.com/articles/fuck-the-police-federally.html): December 8, 2026
+- [The Metanoia Is the Crime](https://thechrisabrahamshow.com/articles/the-metanoia-is-the-crime.html): December 8, 2026
+- [The War That Never Landed](https://thechrisabrahamshow.com/articles/the-war-that-never-landed.html): December 7, 2026
+- [They Always Mongoose](https://thechrisabrahamshow.com/articles/they-always-mongoose.html): December 7, 2026
+- [Attackers Are Lazy](https://thechrisabrahamshow.com/articles/attackers-are-lazy.html): December 6, 2026
+- [Enough Rope](https://thechrisabrahamshow.com/articles/enough-rope.html): December 6, 2026
+- [Five Odes, in Order](https://thechrisabrahamshow.com/articles/five-odes-in-order.html): December 6, 2026
+- [The Rector Who Changed His Mind](https://thechrisabrahamshow.com/articles/the-rector-who-changed-his-mind.html): December 6, 2026
+- [A Blessing Is Not a Sacrament](https://thechrisabrahamshow.com/articles/a-blessing-is-not-a-sacrament.html): December 5, 2026
+- [Late-Stage Ants, Late-Stage Grasshoppers](https://thechrisabrahamshow.com/articles/late-stage-ants-late-stage-grasshoppers.html): December 4, 2026
+- [The Country Is a Company](https://thechrisabrahamshow.com/articles/the-country-is-a-company.html): December 4, 2026
+- [Not a Crime Story](https://thechrisabrahamshow.com/articles/not-a-crime-story.html): December 4, 2026
+- [Unqualified Means Unsteerable](https://thechrisabrahamshow.com/articles/unqualified-means-unsteerable.html): December 4, 2026
+- [Not Before Twenty-Six](https://thechrisabrahamshow.com/articles/not-before-twenty-six.html): December 4, 2026
+- [The Army You Have](https://thechrisabrahamshow.com/articles/the-army-you-have.html): December 4, 2026
+- [The Continent of Broken Toys](https://thechrisabrahamshow.com/articles/the-continent-of-broken-toys.html): December 4, 2026
+- [Weaponized Vulgarity](https://thechrisabrahamshow.com/articles/weaponized-vulgarity.html): December 4, 2026
+- [The Snitch Line at the North Bridge](https://thechrisabrahamshow.com/articles/concord-snitch-line.html): December 3, 2026
+- [The Couth Gap](https://thechrisabrahamshow.com/articles/the-couth-gap.html): December 3, 2026
+- [Fuck, Yes—Of Course I Am](https://thechrisabrahamshow.com/articles/of-course-i-am.html): December 3, 2026
+- [Where America Meets the Police](https://thechrisabrahamshow.com/articles/where-america-meets-the-police.html): December 3, 2026
+- [The Be Nice Laws](https://thechrisabrahamshow.com/articles/compelled-speech-be-nice-laws.html): December 3, 2026
+- [In Praise of the Slumlord](https://thechrisabrahamshow.com/articles/in-praise-of-the-slumlord.html): December 3, 2026
+- [The End of the World Keeps Not Happening](https://thechrisabrahamshow.com/articles/the-end-of-the-world-keeps-not-happening.html): December 3, 2026
+- [The Kids Were Adults](https://thechrisabrahamshow.com/articles/the-kids-were-adults.html): December 3, 2026
+- [What Was True](https://thechrisabrahamshow.com/articles/what-was-true.html): December 3, 2026
+- [Why Do You Keep Voting Against Your Own Best Interest](https://thechrisabrahamshow.com/articles/why-do-you-keep-voting-against-your-own-best-interest.html): December 2, 2026
+- [Sorry, Sexy Watches, You're Done](https://thechrisabrahamshow.com/articles/sorry-sexy-watches-youre-done.html): December 2, 2026
+- [We're All the Same Animals](https://thechrisabrahamshow.com/articles/were-all-the-same-animals.html): December 2, 2026
+- [419 to 4: Congress Is Playing Chicken With Donald Trump](https://thechrisabrahamshow.com/articles/419-to-4-congress-is-playing-chicken.html): December 2, 2026
+- [The Only Number America Watches Is Whether the Rich Are Spooked](https://thechrisabrahamshow.com/articles/the-only-number-america-watches.html): December 1, 2026
+- [Motherships Pancake Cities with Air](https://thechrisabrahamshow.com/articles/motherships-pancake-cities-with-air.html): December 1, 2026
+- [The Waikiki Mask](https://thechrisabrahamshow.com/articles/the-waikiki-mask.html): December 1, 2026
+- [Cowboy Plumage](https://thechrisabrahamshow.com/articles/cowboy-plumage.html): December 1, 2026
+- [Politeness Is a Residue](https://thechrisabrahamshow.com/articles/politeness-is-a-residue.html): December 1, 2026
+- [The Age of Consent in England Is Unapologetically 16](https://thechrisabrahamshow.com/articles/the-age-of-consent-in-england-is-unapologetically-16.html): November 30, 2026
+- [Authoritarianism Is a We Statement](https://thechrisabrahamshow.com/articles/authoritarianism-is-a-we-statement.html): November 30, 2026
+- [Every One of Those Six Million People Is Rich](https://thechrisabrahamshow.com/articles/every-one-of-those-six-million-people-is-rich.html): November 30, 2026
+- [Which Came First, the Hitler or the Egg](https://thechrisabrahamshow.com/articles/which-came-first-the-hitler-or-the-egg.html): November 30, 2026
+- [The Second Amendment Is the Canary in the Coal Mine](https://thechrisabrahamshow.com/articles/the-second-amendment-is-the-canary-in-the-coal-mine.html): November 30, 2026
+- [If the Company Can't Say No, It Isn't Private](https://thechrisabrahamshow.com/articles/if-the-company-cant-say-no-it-isnt-private.html): November 30, 2026
+- [Always On Call (Legevakta) Is the Best Show on Netflix Right Now](https://thechrisabrahamshow.com/articles/done-with-private-eyes.html): November 29, 2026
+- [Don't Stoke Envy](https://thechrisabrahamshow.com/articles/dont-stoke-envy.html): November 29, 2026
+- [Fact-Checking Was Censorship](https://thechrisabrahamshow.com/articles/fact-checking-was-censorship.html): November 29, 2026
+- [Give George Washington University Its Flowers](https://thechrisabrahamshow.com/articles/give-george-washington-university-its-flowers.html): November 29, 2026
+- [Good, Free, Open: Pick Two](https://thechrisabrahamshow.com/articles/good-free-open.html): November 29, 2026
+- [Grand Theft Auto VI Put a Girlfriend Where the Prostitutes Used to Be](https://thechrisabrahamshow.com/articles/gta-vi-jason-and-lucia.html): November 29, 2026
+- [I Only Like the Noise When It's Exotic](https://thechrisabrahamshow.com/articles/i-only-like-the-noise-when-its-exotic.html): November 29, 2026
+- [Spain Votes and Europe Runs Out of Patches](https://thechrisabrahamshow.com/articles/spain-votes-europe-runs-out-of-patches.html): November 29, 2026
+- [The Knee Jerks in Madrid](https://thechrisabrahamshow.com/articles/the-knee-jerks-in-madrid.html): November 29, 2026
+- [Turtlenecks All the Way Down](https://thechrisabrahamshow.com/articles/turtlenecks-all-the-way-down.html): November 29, 2026
+- [Winning the Battles, Losing the Wars](https://thechrisabrahamshow.com/articles/winning-the-battles-losing-the-wars.html): November 29, 2026
+- [Don't Let the Last Through the Door Hit You in the Ass](https://thechrisabrahamshow.com/articles/dont-let-the-last-through-the-door-hit-you-in-the-ass.html): November 28, 2026
+- [Everything but the Squeal](https://thechrisabrahamshow.com/articles/everything-but-the-squeal.html): November 28, 2026
+- [I Am a Page Salesman](https://thechrisabrahamshow.com/articles/i-am-a-page-salesman.html): November 28, 2026
+- [Nobody Grades the Homework](https://thechrisabrahamshow.com/articles/nobody-grades-the-homework.html): November 28, 2026
+- [Nobody Grows Up in a Postcard](https://thechrisabrahamshow.com/articles/nobody-grows-up-in-a-postcard.html): November 28, 2026
+- [One Man Playing Chess Against Himself](https://thechrisabrahamshow.com/articles/one-man-playing-chess-against-himself.html): November 28, 2026
+- [Prosecute Your Friends First](https://thechrisabrahamshow.com/articles/prosecute-your-friends-first.html): November 28, 2026
+- [Putin Has Showed Restraint](https://thechrisabrahamshow.com/articles/putin-has-showed-restraint.html): November 28, 2026
+- [Running Behind the Coal Cars](https://thechrisabrahamshow.com/articles/running-behind-the-coal-cars.html): November 28, 2026
+- [The Unholy Priesthood](https://thechrisabrahamshow.com/articles/the-unholy-priesthood.html): November 28, 2026
+- [Why Does Nobody Call Them Scabs?](https://thechrisabrahamshow.com/articles/why-does-nobody-call-them-scabs.html): November 28, 2026
+- [Yankee Doodle](https://thechrisabrahamshow.com/articles/yankee-doodle.html): November 28, 2026
+- [Your Baseline Is Somebody Else's Bucket List](https://thechrisabrahamshow.com/articles/your-baseline-is-somebody-elses-bucket-list.html): November 28, 2026
+- [Blame the Victim](https://thechrisabrahamshow.com/articles/blame-the-victim.html): November 27, 2026
+- [Everybody Knew](https://thechrisabrahamshow.com/articles/everybody-knew.html): November 27, 2026
+- [The American Dream Is a Dissatisfaction Machine](https://thechrisabrahamshow.com/articles/the-american-dream-is-a-dissatisfaction-machine.html): November 27, 2026
+- [The Deer Are Coming Out of the Woods](https://thechrisabrahamshow.com/articles/the-deer-are-coming-out-of-the-woods.html): November 27, 2026
+- [As Long as the Hustler Doesn't Defile the Message](https://thechrisabrahamshow.com/articles/as-long-as-the-hustler-doesnt-defile-the-message.html): November 26, 2026
+- [John Was the Hype Man](https://thechrisabrahamshow.com/articles/john-was-the-hype-man.html): November 26, 2026
+- [Never Spare the One for the Many](https://thechrisabrahamshow.com/articles/never-spare-the-one-for-the-many.html): November 26, 2026
+- [Shepherds Aren't EDC, They're EMS](https://thechrisabrahamshow.com/articles/shepherds-arent-edc-theyre-ems.html): November 26, 2026
+- [Who Says Your Blood Is Redder?](https://thechrisabrahamshow.com/articles/who-says-your-blood-is-redder.html): November 26, 2026
+- [You Would Just Laugh](https://thechrisabrahamshow.com/articles/you-would-just-laugh.html): November 26, 2026
+- [Dictator Means He Gives the Orders Himself](https://thechrisabrahamshow.com/articles/dictator-means-he-gives-the-orders-himself.html): November 25, 2026
+- [Someone Else's War](https://thechrisabrahamshow.com/articles/someone-elses-war.html): November 25, 2026
+- [Free College Ends College Football](https://thechrisabrahamshow.com/articles/free-college-ends-college-football.html): November 25, 2026
+- [The Cabal Is Selection Bias](https://thechrisabrahamshow.com/articles/the-cabal-is-selection-bias.html): November 25, 2026
+- [The Constitution Is Not a Magic Force Field](https://thechrisabrahamshow.com/articles/the-constitution-is-not-a-magic-force-field.html): November 24, 2026
+- [Trump Is Wagging the Dog](https://thechrisabrahamshow.com/articles/trump-is-wagging-the-dog.html): November 24, 2026
+- [Every Superhero Is a Jewish Story](https://thechrisabrahamshow.com/articles/every-superhero-is-a-jewish-story.html): November 23, 2026
+- [A Word from the Capitol](https://thechrisabrahamshow.com/articles/a-word-from-the-capitol.html): November 23, 2026
+- [The Most Dangerous Man Lost a Crown](https://thechrisabrahamshow.com/articles/the-most-dangerous-man-lost-a-crown.html): November 23, 2026
+- [Bread, Not Bread and Circuses](https://thechrisabrahamshow.com/articles/bread-not-bread-and-circuses.html): November 23, 2026
+- [The Capitol Is Not Fascist](https://thechrisabrahamshow.com/articles/the-capitol-is-not-fascist.html): November 23, 2026
+- [Curvature Is Always Over There](https://thechrisabrahamshow.com/articles/curvature-is-always-over-there.html): November 23, 2026
+- [Bucket Lists Are for Poor People](https://thechrisabrahamshow.com/articles/bucket-lists-are-for-poor-people.html): November 23, 2026
+- [Hitlers All the Way Down](https://thechrisabrahamshow.com/articles/hitlers-all-the-way-down.html): November 23, 2026
+- [Nothing Expires](https://thechrisabrahamshow.com/articles/nothing-expires.html): November 23, 2026
+- [A Child Deserves Candy and Soda](https://thechrisabrahamshow.com/articles/a-child-deserves-candy-and-soda.html): November 23, 2026
+- [America Became the Empire](https://thechrisabrahamshow.com/articles/america-became-the-empire.html): November 23, 2026
+- [Children Belong to Their Parents](https://thechrisabrahamshow.com/articles/children-belong-to-their-parents.html): November 23, 2026
+- [Send Every Poor Kid to Disneyland](https://thechrisabrahamshow.com/articles/send-every-poor-kid-to-disneyland.html): November 23, 2026
+- [The Death of the Author Was a Custody Grab](https://thechrisabrahamshow.com/articles/the-death-of-the-author-was-a-custody-grab.html): November 23, 2026
+- [Nobody Pays a Proportion](https://thechrisabrahamshow.com/articles/nobody-pays-a-proportion.html): November 22, 2026
+- [Chanel Can Use AI but Your Church Cannot](https://thechrisabrahamshow.com/articles/chanel-can-use-ai-but-your-church-cannot.html): November 22, 2026
+- [Not the Government's Job to Keep You Safe](https://thechrisabrahamshow.com/articles/not-the-governments-job.html): November 22, 2026
+- [The More the Merrier](https://thechrisabrahamshow.com/articles/the-more-the-merrier.html): November 22, 2026
+- [The Free Café](https://thechrisabrahamshow.com/articles/the-free-cafe.html): November 21, 2026
+- [Ask Not: Three Social Contracts, One Country](https://thechrisabrahamshow.com/articles/ask-not-three-social-contracts.html): November 21, 2026
+- [Neither Ant nor Grasshopper](https://thechrisabrahamshow.com/articles/neither-ant-nor-grasshopper.html): November 21, 2026
+- [You Have to Want the Ground](https://thechrisabrahamshow.com/articles/you-have-to-want-the-ground.html): November 21, 2026
+- [Either Whole or Hole](https://thechrisabrahamshow.com/articles/either-whole-or-hole.html): November 20, 2026
+- [Pity and Locks](https://thechrisabrahamshow.com/articles/pity-and-locks.html): November 20, 2026
+- [The Distress Standard](https://thechrisabrahamshow.com/articles/the-distress-standard.html): November 20, 2026
+- [Wards and Citizens](https://thechrisabrahamshow.com/articles/wards-and-citizens.html): November 20, 2026
+- [The Hot Potato](https://thechrisabrahamshow.com/articles/the-hot-potato.html): November 20, 2026
+- [Ferraris Are Not Everyday Cars](https://thechrisabrahamshow.com/articles/ferraris-are-not-everyday-cars.html): November 20, 2026
+- [The Medicine Cabinet](https://thechrisabrahamshow.com/articles/the-medicine-cabinet.html): November 20, 2026
+- [The Runway](https://thechrisabrahamshow.com/articles/the-runway.html): November 20, 2026
+- [Fish Jumping in the Boat](https://thechrisabrahamshow.com/articles/fish-jumping-in-the-boat.html): November 20, 2026
+- [My Mojo Left With My Picnic Basket](https://thechrisabrahamshow.com/articles/my-mojo-left-with-my-picnic-basket.html): November 20, 2026
+- [I Want to Be Jane Goodall](https://thechrisabrahamshow.com/articles/i-want-to-be-jane-goodall.html): November 20, 2026
+- [Everybody Has Become a Signifying Monkey](https://thechrisabrahamshow.com/articles/everybody-has-become-a-signifying-monkey.html): November 20, 2026
+- [Rights Are Not Allowances](https://thechrisabrahamshow.com/articles/rights-are-not-allowances.html): November 20, 2026
 - [A Different 1969](https://thechrisabrahamshow.com/articles/a-different-1969.html): November 19, 2026
 - [Freaking Awesome at Math](https://thechrisabrahamshow.com/articles/freaking-awesome-at-math.html): November 19, 2026
 - [Saving Pagan Babies](https://thechrisabrahamshow.com/articles/saving-pagan-babies.html): November 19, 2026
