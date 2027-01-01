@@ -1630,7 +1630,8 @@ def build(show, eps):
     global SIDEBAR, FIRST_YEAR, LAST_YEAR
     total = len(eps)
     first, latest = eps[0], eps[-1]
-    FIRST_YEAR, LAST_YEAR = when(first).year, when(latest).year
+    FIRST_YEAR = when(first).year
+    LAST_YEAR = max(when(latest).year, datetime.date.today().year)
     SIDEBAR = "\n".join([
         '    <aside class="sidebar">',
         '      <form class="search" method="get" action="/search.html" role="search">',
